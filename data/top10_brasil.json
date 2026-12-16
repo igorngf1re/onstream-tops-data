@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:01:58Z",
+  "generated_at": "2026-12-16T19:15:05Z",
   "week_start": "2026-12-14",
   "country": "BR",
   "health": {
@@ -47,7 +47,7 @@
         "anilist"
       ]
     },
-    "last_full_success": "2026-12-16T04:01:58Z"
+    "last_full_success": "2026-12-16T19:15:05Z"
   },
   "providers": {
     "netflix": [
@@ -61,12 +61,12 @@
         "tmdb_id": 1515392,
         "imdb_id": "tt37593192",
         "poster_path": "/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
-        "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+        "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
         "logo_path": "/35ReC4OmgIJHDOoIaPSA39GQH5A.png",
         "overview": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
-        "vote_average": 6.088,
+        "vote_average": 6.1,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 2,
@@ -84,7 +84,7 @@
         "overview": "As araras Blu e Jade vivem felizes com seus filhos no Rio de Janeiro. Quando seus donos, Túlio e Linda, encontram pássaros de sua espécie na Amazônia, eles decidem partir para novas aventuras na região Norte do país. Só que nem tudo é perfeito: Nigel, o velho inimigo de Blu e Jade, está de volta para se vingar.",
         "vote_average": 6.516,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 3,
@@ -102,7 +102,7 @@
         "overview": "Em um futuro próximo, as máquinas substituem os seres humanos no ringue. As lutas de boxe, nesse contexto, acontecem entre robôs de alta tecnologia e Charlie, um ex-lutador frustrado, não consegue se adaptar a isso. Quando tudo parece perdido, ele se une ao filho para construir um competidor imbatível.",
         "vote_average": 7.159,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 4,
@@ -120,7 +120,7 @@
         "overview": "Capturada por contrabandistas de animais quando tinha acabado de nascer, a arara Blu nunca aprendeu a voar e vive uma vida domesticada feliz em Minnesota, nos Estados Unidos, com sua dona, Linda. Blu pensa que é a última arara de sua espécie. Mas quando descobrem que Jade, uma fêmea, vive no Rio de Janeiro, Blu e Linda vão ao seu encontro em para recuperar a espécie.",
         "vote_average": 6.776,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 5,
@@ -135,7 +135,7 @@
         "backdrop_path": "/bMVyZyhqy3t87KBpfvSWROvBnA4.jpg",
         "vote_average": 9.0,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 6,
@@ -153,7 +153,7 @@
         "overview": "Cadu Maverick (Shia LaBeouf) é um jovem pinguim, que tem o lendário surfista Big Z como ídolo. Um dia ele decide deixar sua família e sua cidade, Shiverpool, na Antártida, para participar do Big Z Memorial Surf Off, um torneio de surf realizado na ilha Pen-Gu. Cadu acredita que caso vença o torneio ganhará respeito e admiração, seu grande sonho. Mas lá ele conhece um veterano surfista chamado Grego (Jeff Bridges), com quem aprende que o campeão nem sempre é aquele que chega em 1º lugar nas competições.",
         "vote_average": 6.538,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 7,
@@ -168,9 +168,9 @@
         "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
         "logo_path": "/5fydTBZZ410IRswt6NAMFQbfC4H.png",
         "overview": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
-        "vote_average": 6.236,
+        "vote_average": 6.2,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 8,
@@ -188,7 +188,7 @@
         "overview": "Ferdinando é um touro com um temperamento calmo e tranquilo, que prefere sentar-se embaixo de uma árvore e relaxar ao invés de correr por aí bufando e batendo cabeça com os outros. A medida que vai crescendo, ele se torna forte e grande, mas com o mesmo pensamento. Quando cinco homens vão até sua fazenda para escolher o melhor animal para touradas em Madri, Ferdinando é selecionado acidentalmente.",
         "vote_average": 7.207,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 9,
@@ -206,7 +206,7 @@
         "overview": "Nesta comédia de ação diferente e encantadora, Lilith, a meia-irmã \"malvada\" da Cinderela, rouba a varinha da Fada Madrinha e vira do avesso a clássica história.",
         "vote_average": 7.4,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 10,
@@ -222,9 +222,9 @@
         "logo_path": "/bub4bN4QQYQw0Mb2iRQ9RtkmS5M.png",
         "titled_backdrop_path": "/cINwH1O7Ht8h3ZwOKG9PEOZjazQ.jpg",
         "overview": "Um Grinch que odeia o Natal resolve criar um plano para impedir que os habitantes da pequena cidade de Quemlândia possam comemorar a data festiva. Para tanto, na véspera do grande dia, o Grinch resolve invadir as casas das pessoas e furtivamente roubar delas tudo o que esteja relacionado ao Natal.",
-        "vote_average": 6.785,
+        "vote_average": 6.8,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:08Z"
+        "fetched_at": "2026-12-16T19:14:11Z"
       },
       {
         "rank": 1,
@@ -240,9 +240,9 @@
         "logo_path": "/7M5GCyEA0OVopabsUvABmcUa4z5.png",
         "titled_backdrop_path": "/salB5gsHGbEv33VMtSDw34UNBXT.jpg",
         "overview": "Cansado do perrengue e afundado em dívidas familiares, Gabriel é tentado pelo estilo de vida dos Rauls, uma galera jovem que comete crimes digitais.",
-        "vote_average": 5.7,
+        "vote_average": 5.9,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 2,
@@ -258,9 +258,9 @@
         "logo_path": "/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
         "titled_backdrop_path": "/siNoW8QsO3yxiIw0waCejorzYzW.jpg",
         "overview": "Uma corajosa oficial da Marinha se aproxima do secretário de defesa e descobre um rastro de segredos que pode ligá-lo a uma ameaça global.",
-        "vote_average": 6.119,
+        "vote_average": 6.104,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 3,
@@ -277,7 +277,7 @@
         "overview": "As primeiras impressões dão lugar a algo mais profundo entre Elizabeth Bennet e Sr. Darcy nesta adaptação fiel e atual do romance clássico.",
         "vote_average": 5.8,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z",
+        "fetched_at": "2026-12-16T19:14:12Z",
         "titled_backdrop_path": "/fQiXOLiGqeFiGyLyFkvv4JrpPz6.jpg"
       },
       {
@@ -296,7 +296,7 @@
         "overview": "Aprofundando-se nas histórias de fundo e no contexto das pessoas e eventos dos evangelhos, a Primeira Temporada do projeto de mídia de maior financiamento coletivo pelo público de todos os tempos apresenta pessoas como Simão Pedro, Nicodemos, Maria Madalena, Mateus e, claro, Jesus de uma forma nunca antes vista em filme.",
         "vote_average": 8.9,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 5,
@@ -314,7 +314,7 @@
         "overview": "Em busca de um prêmio que pode mudar suas vidas, vários casais embarcam em uma jornada para um lugar paradisíaco e enfrentam desafios com a ajuda da sogra.",
         "vote_average": 7.4,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 6,
@@ -331,7 +331,7 @@
         "overview": "Segue jovens duplas de padeiros e fabricantes enquanto competem em desafios de panificação e artesanato que dão vida à Dollhouse.",
         "vote_average": 0.5,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 7,
@@ -349,7 +349,7 @@
         "overview": "Na noite de Halloween, as garotas de um grupo de dança são tomadas por desejos profanos, visões fantasmagóricas e culpa católica depois que um ritual de iniciação dá errado.",
         "vote_average": 8.027,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 8,
@@ -367,7 +367,7 @@
         "overview": "Na Polônia recém-democrática de 1989, um presidiário e um político em ascensão precisam evitar um banho de sangue em uma prisão de Mroki, onde velhos hábitos se recusam a morrer.",
         "vote_average": 7.5,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 9,
@@ -385,7 +385,7 @@
         "overview": "Dono de uma luxuosa boate em Nova York, o empresário James St. Patrick também atua como um dos chefões do tráfico de drogas, mas vive em conflito em relação à vida dupla.",
         "vote_average": 7.7,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       },
       {
         "rank": 10,
@@ -400,9 +400,9 @@
         "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
         "logo_path": "/AhgrVNYtCNt4AOBkoGb3NsAZv0q.png",
         "overview": "Patsy e John Ramsey enfrentam o luto e a exposição após o assassinato da filha, em meio a uma investigação cheia de falhas que gera conflitos e deixa a mídia em frenesi.",
-        "vote_average": 7.211,
+        "vote_average": 7.2,
         "source": "netflix_official",
-        "fetched_at": "2026-12-16T04:01:09Z"
+        "fetched_at": "2026-12-16T19:14:12Z"
       }
     ],
     "prime": [
@@ -419,9 +419,9 @@
         "backdrop_path": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
         "logo_path": "/mCRRIzvGBDkzmKpuS2MyejDHHCF.png",
         "overview": "O casamento de Joe e Angela está por um fio. Quando eles convidam seus enigmáticos vizinhos do andar de cima para um jantar, a noite toma rumos inesperados e o que prometia ser uma noite tranquila rapidamente descarrila. Os vizinhos trazem uma proposta inesperada e provocativa que obriga os dois casais a confrontarem seus desejos, intimidades e crises existenciais",
-        "vote_average": 7.19,
+        "vote_average": 7.184,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 2,
@@ -437,9 +437,9 @@
         "logo_path": "/2pWpVRlXwZCBPwhZianV98lKm4D.png",
         "titled_backdrop_path": "/pVh6HQKqCXlXXAGecJdLOardgBL.jpg",
         "overview": "O mundo entra em colapso quando uma meteorologista, em plena transmissão ao vivo, é dominada por uma força invisível, perdendo a fala e emitindo sons perturbadores. Enquanto fenômenos inexplicáveis e sinais de controle mental em massa se espalham, um informante tenta expor segredos governamentais guardados por décadas.",
-        "vote_average": 7.4,
+        "vote_average": 7.385,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 3,
@@ -455,9 +455,9 @@
         "logo_path": "/3iwqmEyyMGawO30DQd19kBXqAZA.png",
         "titled_backdrop_path": "/8Y8kopZCws5kE3B6IEESFJhfYv5.jpg",
         "overview": "Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre que a consequência é sinistra.",
-        "vote_average": 8.141,
+        "vote_average": 8.142,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 4,
@@ -473,9 +473,9 @@
         "logo_path": "/iFHPRomIcUxpOJBkT2sDB62iYED.png",
         "titled_backdrop_path": "/xfHKcexuWPhOz1aLoxshtaLAsAy.jpg",
         "overview": "O professor de ciências Ryland Grace acorda em uma espaçonave a anos-luz de casa, sem nenhuma lembrança de quem é ou como chegou ali. À medida que sua memória retorna, ele começa a descobrir sua missão: resolver o enigma de uma substância misteriosa que está fazendo o Sol morrer. Ele precisará recorrer ao seu conhecimento científico e a ideias nada convencionais para salvar tudo na Terra da extinção… mas uma amizade inesperada pode significar que ele não terá que fazer isso sozinho.",
-        "vote_average": 8.602,
+        "vote_average": 8.601,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 5,
@@ -491,9 +491,9 @@
         "logo_path": "/vUKvMuKaz8o4QuLQJrW6McYlfMe.png",
         "titled_backdrop_path": "/bFWVrD4SmxjWddaPaYiiYZbcUBi.jpg",
         "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
-        "vote_average": 6.578,
+        "vote_average": 6.583,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 6,
@@ -509,9 +509,9 @@
         "logo_path": "/g0cjlPdVV1CC7UvMs1ioix7bLET.png",
         "titled_backdrop_path": "/7uBhiADFSjbe4l5g5JcJaoC1sn3.jpg",
         "overview": "Após saírem vencedores da última edição dos Jogos Vorazes, as atitudes desafiadoras de Katniss e Peeta acabam inspirando uma rebelião contra a opressiva Capital. No entanto, os dois são obrigados a participarem de uma edição especial do torneio, o Massacre Quaternário, que acontece apenas a cada 25 anos, e reúne vencedores das edições anteriores.",
-        "vote_average": 7.43,
+        "vote_average": 7.431,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 7,
@@ -529,7 +529,7 @@
         "overview": "Cheryl Bradshaw é uma participante solteira do programa de namoro que fez sucesso na TV nos anos 70, The Dating Game. Influenciada pelas aparências, ela escolhe o solteiro número um, Rodney Alcala, sem saber que por trás da fachada encantadora de Alcala se esconde um assassino em série psicopata.",
         "vote_average": 6.399,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 8,
@@ -547,28 +547,10 @@
         "overview": "Uma grande explosão fez com que Tóquio fosse destruída em 1988. Em seu lugar, foi construída Neo-Tóquio, que, em 2019, sofre com atentados terroristas por toda a cidade. Kaneda e Tetsuo são amigos que integram uma gangue de motoqueiros. Eles disputam rachas violentos com uma gangue rival, os Palhaços, até que um dia, Tetsuo encontra Takashi, uma estranha criança com poderes que fugiu do hospital onde era mantido como cobaia. Tetsuo é ferido no encontro e, antes de receber a ajuda dos amigos, é levado por integrantes do exército, liderados pelo coronel Shikishima. A partir de então, Tetsuo passa a desenvolver poderes inimagináveis, o que faz com que seja comparado ao lendário Akira, responsável pela explosão de 1988. Paralelamente, Kaneda se interessa por Kei, uma garota envolvida com espiões, que tenta decifrar o enigma por trás das cobaias controladas pelo exército.",
         "vote_average": 7.939,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 9,
-        "platform": "prime",
-        "content_type": "movie",
-        "title": "Amsterdam",
-        "original_title": "Amsterdam",
-        "year": 2022,
-        "tmdb_id": 664469,
-        "imdb_id": "tt10304142",
-        "poster_path": "/vVvWNH0c2jtc7D4XN58XA86vpFd.jpg",
-        "backdrop_path": "/qyI3NAVrzq0THorufGdY91CK0Ea.jpg",
-        "logo_path": "/lTS3Jy7sJprxntldvcJK4UXNENy.png",
-        "titled_backdrop_path": "/gZhH69akf6MPUcgDUgBmjCeoemd.jpg",
-        "overview": "Na década de 1930, três amigos testemunham um assassinato, são acusados ​​e descobrem uma das tramas mais ultrajantes da história americana.",
-        "vote_average": 6.064,
-        "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
-      },
-      {
-        "rank": 10,
         "platform": "prime",
         "content_type": "movie",
         "title": "Inimigo Íntimo",
@@ -582,7 +564,25 @@
         "overview": "Andrej é um programador que se muda com sua esposa para uma casa inteligente que ele está terminando de desenvolver. Mas a tecnologia parece ter vida própria e transforma a vida do casal em um verdadeiro inferno.",
         "vote_average": 5.5,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
+      },
+      {
+        "rank": 10,
+        "platform": "prime",
+        "content_type": "movie",
+        "title": "Amsterdam",
+        "original_title": "Amsterdam",
+        "year": 2022,
+        "tmdb_id": 664469,
+        "imdb_id": "tt10304142",
+        "poster_path": "/vVvWNH0c2jtc7D4XN58XA86vpFd.jpg",
+        "backdrop_path": "/qyI3NAVrzq0THorufGdY91CK0Ea.jpg",
+        "logo_path": "/lTS3Jy7sJprxntldvcJK4UXNENy.png",
+        "titled_backdrop_path": "/gZhH69akf6MPUcgDUgBmjCeoemd.jpg",
+        "overview": "Na década de 1930, três amigos testemunham um assassinato, são acusados ​​e descobrem uma das tramas mais ultrajantes da história americana.",
+        "vote_average": 6.063,
+        "source": "justwatch",
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 1,
@@ -600,7 +600,7 @@
         "overview": "Quando Ruby testemunha, sem querer, um segredo explosivo na escola particular de Maxton Hall, o arrogante e milionário herdeiro James Beaufort tem que lidar, para seu desgosto, com a perspicaz estudante bolsista, e está determinado a silenciar Ruby. A apaixonada troca de insultos entre eles surpreendentemente acende uma faísca...",
         "vote_average": 8.3,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 2,
@@ -618,7 +618,7 @@
         "overview": "Cora, uma fugitiva que se tornou Blade Runner, une forças com Olwen, uma replicante à beira da morte, para caçar um fugitivo numa Los Angeles renascida. Juntas, descobrem uma verdade que ameaça destruir a sua frágil cidade.",
         "vote_average": 6.411,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 3,
@@ -633,9 +633,9 @@
         "backdrop_path": "/aNFblOb9du8236un6o3qROVYDX4.jpg",
         "logo_path": "/88JubsWMJ8WuG9qPwEJLrTKkgEB.png",
         "overview": "Edmond Dantès, um marinheiro falsamente acusado de traição, é preso no Castelo de If, próximo a Marselha. Após escapar e adotar a identidade do Conde de Monte Cristo, ele planeja se vingar daqueles que o acusaram injustamente.",
-        "vote_average": 7.916,
+        "vote_average": 7.917,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 4,
@@ -651,9 +651,9 @@
         "logo_path": "/tEKF2J2VfK7ow91CSIMaAOKHnvL.png",
         "titled_backdrop_path": "/qF6TeQGe4wufMs1W8ykv8dTDSIG.jpg",
         "overview": "Tendo início em uma época de relativa paz, a série acompanha um grupo de personagens que enfrenta o ressurgimento do mal na Terra-média. Das profundezas escuras das Montanhas de Névoa, das majestosas florestas de Lindon, do belíssimo reino da ilha de Númenor, até os confins do mapa, esses reinos e personagens criarão legados que permanecerão vivos muito além de suas partidas.",
-        "vote_average": 7.222,
+        "vote_average": 7.2,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 5,
@@ -671,7 +671,7 @@
         "overview": "Aprofundando-se nas histórias de fundo e no contexto das pessoas e eventos dos evangelhos, a Primeira Temporada do projeto de mídia de maior financiamento coletivo pelo público de todos os tempos apresenta pessoas como Simão Pedro, Nicodemos, Maria Madalena, Mateus e, claro, Jesus de uma forma nunca antes vista em filme.",
         "vote_average": 8.9,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 6,
@@ -689,7 +689,7 @@
         "overview": "Patrick Jane é famoso por sua habilidade de alta percepção de tudo que está ao seu redor. Ele já quase foi uma celebridade, alegando ser médium vidente, mas agora admite que fingia ter poderes paranormais. Com sua grande habilidade de observação, Patrick trabalha como consultor independente para as autoridades da Califórnia, resolvendo um número considerável de crimes complicados.",
         "vote_average": 8.424,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 7,
@@ -707,7 +707,7 @@
         "overview": "Após ter passado uma noite com uma mulher totalmente desconhecida, um homem acorda e encontra a tal mulher esfaqueada até a morte. Ele é acusado de a ter assassinado. As investigações policiais denunciam as relações complexas entre diversos casos que foram analisados pela polícia da cidade de Nova York nos Estados Unidos, sistema criminal, procedimentos legais e o temido purgatório de Rikers Island, é lá onde os acusados são presos em espera de seu julgamento final.",
         "vote_average": 7.986,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 8,
@@ -722,9 +722,9 @@
         "backdrop_path": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
         "logo_path": "/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
         "overview": "Lucy acorda exatamente às 3h33 todas as noites. Nada faz sentido na vida dela há muito tempo, mas as respostas estão lá fora, em algum lugar, no fim de uma série de assassinatos brutais.",
-        "vote_average": 7.247,
+        "vote_average": 7.233,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 9,
@@ -739,9 +739,9 @@
         "backdrop_path": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
         "logo_path": "/4QwiJB2PwXWFHy7tbV6nIfWjBmT.png",
         "overview": "John Nolan, um homem de 40 anos, deixa para trás sua vida confortável em uma cidade pequena para viver seu sonho de ser um agente policial no Departamento de Polícia de Los Angeles. Como o novato mais velho, ele enfrenta a descrença de seus colegas.",
-        "vote_average": 8.527,
+        "vote_average": 8.528,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       },
       {
         "rank": 10,
@@ -758,7 +758,7 @@
         "overview": "Dana Scully e Fox Mulder são dois agentes do FBI que investigam casos não solucionados, estranhos e inexplicáveis que envolvem fenômenos paranormais.",
         "vote_average": 8.37,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:12Z"
+        "fetched_at": "2026-12-16T19:14:13Z"
       }
     ],
     "disney": [
@@ -775,9 +775,9 @@
         "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
         "logo_path": "/8teDRJ22SD6Ss2cau32srBdW3Wh.png",
         "overview": "Após a população mundial ter sido devastada por uma pandemia, um homem vive uma existência solitária em um hangar de aviões no Colorado com seu cachorro e um pistoleiro taciturno com quem fez amizade. Quando uma transmissão misteriosa surge no rádio enquanto ele pilota seu velho Cessna, isso desencadeia uma busca pela origem do som.",
-        "vote_average": 7.141,
+        "vote_average": 7.138,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 2,
@@ -793,9 +793,9 @@
         "logo_path": "/oHP5aXQ4gg15t9EsBhgKENeCKdG.png",
         "titled_backdrop_path": "/fWqMChy2lPMq8UDXARCP4XYARp.jpg",
         "overview": "Em 1990, o vendedor de móveis Clark descobre em sua loja um portal para os \"Backrooms\", um labirinto infinito de escritórios surreais. Fascinado, ele convence sua funcionária Kat e o namorado dela a mapearem as anomalias do local. Após o desaparecimento de Clark, sua terapeuta, a Dra. Mary Kline, mergulha na dimensão impossível para resgatá-lo, sendo forçada a confrontar seus próprios traumas enquanto busca uma saída.",
-        "vote_average": 6.973,
+        "vote_average": 7.0,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 3,
@@ -812,7 +812,7 @@
         "overview": "Nikki é uma ex-militar que lutou nos piores campos de batalha da guerra, mas nada se compara à dor de ter sua filha sequestrada. Caçada por bandidos e policiais, ela usará cada habilidade mortal que aprendeu em combate para invadir o submundo do crime e resgatar a única coisa que importa para ela.",
         "vote_average": 8.358,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 4,
@@ -830,7 +830,7 @@
         "overview": "Veneza, século XVIII. Cecília cresceu entre as paredes do Ospedale della Pietà, o orfanato que também é lar da orquestra mais respeitada do mundo. Violinista extraordinária, ela se apresenta atrás de uma grade para os ricos padroeiros da instituição. Nunca além disso. Até que um novo professor de violino chega e muda tudo. Seu nome é Antonio Vivaldi.",
         "vote_average": 7.0,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 5,
@@ -841,7 +841,7 @@
         "year": 2026,
         "tmdb_id": 1786842,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 6,
@@ -856,9 +856,9 @@
         "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
         "logo_path": "/5oIYY4xaVf4aqWSBNIbgpXMFVMv.png",
         "overview": "Uma família de Chicago planeja passar o Natal em Paris. Porém, em meio às confusões da viagem, um dos filhos, Kevin, acaba esquecido em casa. O garoto de apenas oito anos é obrigado a se virar sozinho e defender a casa de dois insistentes ladrões.",
-        "vote_average": 7.481,
+        "vote_average": 7.482,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 7,
@@ -876,7 +876,7 @@
         "overview": "Após herdar um anel de seu tio, o hobbit Frodo participa da missão de salvar a Terra-Média do perverso Sauron. Ele precisa conduzir o Um Anel até a Montanha da Perdição e destruí-lo para sempre e, para isso, conta com a aliança de oito bravos companheiros contando com um mago, três hobbits, um elfo, um anão e dois homens.",
         "vote_average": 8.453,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 8,
@@ -892,9 +892,9 @@
         "logo_path": "/bub4bN4QQYQw0Mb2iRQ9RtkmS5M.png",
         "titled_backdrop_path": "/cINwH1O7Ht8h3ZwOKG9PEOZjazQ.jpg",
         "overview": "Um Grinch que odeia o Natal resolve criar um plano para impedir que os habitantes da pequena cidade de Quemlândia possam comemorar a data festiva. Para tanto, na véspera do grande dia, o Grinch resolve invadir as casas das pessoas e furtivamente roubar delas tudo o que esteja relacionado ao Natal.",
-        "vote_average": 6.785,
+        "vote_average": 6.8,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 9,
@@ -903,24 +903,24 @@
         "title": "Doctor Doom vs. Vingadores da Marvel",
         "year": 2026,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 10,
         "platform": "disney",
         "content_type": "movie",
-        "title": "Herói de Dois Mundos",
-        "original_title": "刺杀小说家",
-        "year": 2021,
-        "tmdb_id": 611698,
-        "imdb_id": "tt9685342",
-        "poster_path": "/wA5DBbGpWOI98gjsg0g6ATVJHFU.jpg",
-        "backdrop_path": "/vnH8IHc0202E8h2UtdpEe2ILjF0.jpg",
-        "logo_path": "/jiQkGIrsOK4yI2QjshgTVzzirq5.png",
-        "overview": "Seis anos após o sequestro de sua filha, um homem é contratado para matar o autor de um romance de fantasia, mas o mundo do romance parece se cruzar com a realidade.",
-        "vote_average": 7.126,
+        "title": "Último Alvo",
+        "original_title": "Absolution",
+        "year": 2024,
+        "tmdb_id": 974453,
+        "imdb_id": "tt8337290",
+        "poster_path": "/tUyBqt4A9mIqQNjbzMsQSFhDb3r.jpg",
+        "backdrop_path": "/7bIWKyWdT04HTY3PqLETT8CH7jo.jpg",
+        "logo_path": "/eElfPfCXLaEPKcEjFXkxQ0TzzDg.png",
+        "overview": "Um velho gângster ex-boxeador que trabalha para um chefe do crime de Boston recebe um diagnóstico perturbador. Apesar de uma memória vacilante, ele tenta corrigir os pecados do seu passado e reconectar-se com seus filhos distantes. Ele está determinado a deixar um legado positivo para seu neto, mas o submundo do crime não o deixa e ele vai tomar o controle.",
+        "vote_average": 5.905,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:13Z"
+        "fetched_at": "2026-12-16T19:14:14Z"
       },
       {
         "rank": 1,
@@ -938,7 +938,7 @@
         "overview": "Percy Jackson terá uma missão perigosa. Enquanto enfrenta monstros e engana deuses, ele terá uma jornada através dos EUA para devolver o raio-mestre de Zeus e impedir uma guerra iminente. Com a ajuda de seus colegas de missão, Annabeth e Grover, a jornada de Percy o deixará mais próximo das respostas das seguintes perguntas: \"como se encaixar num mundo onde ele se sente deslocado?\" e \"qual será o seu futuro?\".",
         "vote_average": 7.276,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 2,
@@ -956,7 +956,7 @@
         "overview": "A série conta a história de Elizabeth Holmes e Theranos, um conto inacreditável de ambição e fama que deu terrivelmente errado. Como a bilionária mais jovem do mundo perdeu tudo em um piscar de olhos?",
         "vote_average": 7.394,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 3,
@@ -974,7 +974,7 @@
         "overview": "Três desconhecidos que compartilham uma obsessão por crimes e de repente, se veem envolvidos em um quando investigam a misteriosa morte de um vizinho no prédio em que moram em Nova York.",
         "vote_average": 8.4,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 4,
@@ -990,9 +990,9 @@
         "logo_path": "/1SEW33fQb4RfXQ6hWeuo7j2d5sR.png",
         "titled_backdrop_path": "/hJieOlQ4sFW8FkO0bc3hqy8SCPb.jpg",
         "overview": "Um Visão repaginado tem se escondido daqueles que buscam usá-lo como arma. Enquanto permanece na clandestinidade, ele consulta as personalidades de IA embutidas em sua programação, incluindo o infame Ultron, para encontrar seu verdadeiro propósito. Essa vida tranquila de autorreflexão chega ao fim quando uma recompensa por sua cabeça o força a fugir ao lado de Thomas Shepard, um garoto misterioso que pode ser a reencarnação de seu filho.",
-        "vote_average": 8.138,
+        "vote_average": 8.131,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 5,
@@ -1008,9 +1008,9 @@
         "logo_path": "/zxkpNfoj4o6gnJiaTC6JupZSbtp.png",
         "titled_backdrop_path": "/bfoD6PtevKwRMRrE4zWXVWisKxy.jpg",
         "overview": "Os médicos do Grey Sloan Memorial Hospital lidam diariamente com casos e consequências de vida ou morte. É um no outro que eles encontram apoio, conforto, amizade e, às vezes, até mais que amizade... Juntos, eles descobrem o quanto a vida profissional e a pessoal podem ser complicadas e se misturarem no meio do caminho.",
-        "vote_average": 8.197,
+        "vote_average": 8.196,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 6,
@@ -1026,9 +1026,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 7,
@@ -1045,7 +1045,7 @@
         "overview": "Dana Scully e Fox Mulder são dois agentes do FBI que investigam casos não solucionados, estranhos e inexplicáveis que envolvem fenômenos paranormais.",
         "vote_average": 8.37,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 8,
@@ -1062,7 +1062,7 @@
         "overview": "A agente do FBI Alice Black está à caça de uma misteriosa e calculista assassina em série. Ambas trilham caminhos distintos em busca de justiça, e à medida que suas vidas começam a se entrelaçar, a linha entre o certo e o errado se torna cada vez mais tênue.",
         "vote_average": 7.5,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 9,
@@ -1080,7 +1080,7 @@
         "overview": "Começando imediatamente depois que Loki rouba o Tesseract (de novo), ele se encontra diante da Autoridade de Variação Temporal, uma organização burocrática que existe fora do tempo e espaço. Forçado a responder por seus crimes contra a linha do tempo, ele recebe uma escolha: Ser deletado da realidade ou ajudar a capturar uma ameaça ainda maior.",
         "vote_average": 8.184,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 10,
@@ -1095,9 +1095,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:16Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       }
     ],
     "hbo": [
@@ -1117,7 +1117,7 @@
         "overview": "É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.",
         "vote_average": 8.4,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 2,
@@ -1133,9 +1133,9 @@
         "logo_path": "/2hY4HZrW6Ym8kZj34dVhOHLLnNh.png",
         "titled_backdrop_path": "/2gLrP5Vkfo2zkwBnfzl4OrTWzqY.jpg",
         "overview": "Em um futuro distante, planetas são comandados por casas nobres que fazem parte de um império feudal intergalático. Paul Atreides é um jovem cuja família toma o controle do planeta deserto Arrakis, também conhecido como Duna. A única fonte da especiaria Melange, a substância mais importante do cosmos, Arrakis se mostra ser um planeta nem um pouco fácil de governar.",
-        "vote_average": 7.787,
+        "vote_average": 7.8,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 3,
@@ -1151,9 +1151,9 @@
         "logo_path": "/e0HtKXHvWKFiYmzP3G8xLo7jo5B.png",
         "titled_backdrop_path": "/nRnYts802okeC8sMWxzqbGfUfde.jpg",
         "overview": "Após um misterioso evento cósmico abalar o bairro Oak Street e o transportar dos subúrbios para um lugar desconhecido, a família Platt descobre que sua sobrevivência vai depender da união entre todos para enfrentar um ambiente agora irreconhecível.",
-        "vote_average": 6.946,
+        "vote_average": 6.944,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 4,
@@ -1169,9 +1169,9 @@
         "logo_path": "/tGkyvxV4v42X1Fg01legQmsaSlT.png",
         "titled_backdrop_path": "/bVWYQjAFZePEQVOU9aEI4YYReKv.jpg",
         "overview": "O tempo passou, mas Sally e Gillian ainda são assombradas pela maldição do clã Owen, que todos que amam acabam morrendo. Agora, as duas devem confrontar poderes que ameaçam acabar com sua família de uma vez por todas.",
-        "vote_average": 7.144,
+        "vote_average": 7.14,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 5,
@@ -1189,7 +1189,7 @@
         "overview": "Cheryl Bradshaw é uma participante solteira do programa de namoro que fez sucesso na TV nos anos 70, The Dating Game. Influenciada pelas aparências, ela escolhe o solteiro número um, Rodney Alcala, sem saber que por trás da fachada encantadora de Alcala se esconde um assassino em série psicopata.",
         "vote_average": 6.399,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 6,
@@ -1204,9 +1204,9 @@
         "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
         "logo_path": "/hWLa38bScpzdocm0ZTyywDbwV45.png",
         "overview": "A jornada de Paul Atreides continua. Ele está determinado a buscar vingança contra aqueles que destruíram sua família e seu lar. Com a ajuda de Chani e dos Fremen, ele embarca em uma jornada espiritual, mística e marcial. Se torna Muad'Dib, o líder messiânico dos Fremen, enquanto luta para evitar um futuro sombrio que ele testemunhou em visões. No entanto, suas ações inadvertidamente desencadeiam uma Guerra Santa em seu nome, que se espalha pelo universo conhecido. Enquanto enfrenta escolhas difíceis entre o amor por Chani e o destino de seu povo, Paul precisa usar suas habilidades e conhecimentos para evitar o terrível futuro que previu.",
-        "vote_average": 8.143,
+        "vote_average": 8.1,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 7,
@@ -1224,7 +1224,7 @@
         "overview": "Trinta anos após os acontecimentos do primeiro filme, um novo blade runner, o oficial K da polícia de Los Angeles, desenterra um segredo há muito enterrado que tem o potencial de mergulhar o que resta da sociedade no caos. A descoberta de K o leva a uma busca para encontrar Rick Deckard, um ex-blade runner do LAPD que está desaparecido há 30 anos.",
         "vote_average": 7.617,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 8,
@@ -1240,9 +1240,9 @@
         "logo_path": "/9vg5FHT2MYsjjnlOmyxc2sATY86.png",
         "titled_backdrop_path": "/sopReGQ5TKaGo7c2cd6GwhQ3T6D.jpg",
         "overview": "O Asilo Arkham foi destruído, e todos os seus detentos foram soltos em Gotham City. Enquanto corre contra o tempo para capturar alguns de seus maiores inimigos, Batman é levado ao limite de suas capacidades físicas e mentais, rumo a um confronto final contra uma nova ameaça: o homem chamado Bane!",
-        "vote_average": 8.973,
+        "vote_average": 8.975,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 9,
@@ -1260,7 +1260,7 @@
         "overview": "Diane Guerrero e Juan Pablo Raba protagonizam esta história de terror sobre um casal devastado pela morte da filha. Desesperados para contatá-la, realizam um ritual que liberta uma entidade cujo assobio aterrorizante anuncia a morte.",
         "vote_average": 5.385,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 10,
@@ -1278,7 +1278,7 @@
         "overview": "No início do século 21, uma grande corporação desenvolve um robô que é mais forte e ágil que o ser humano e se equiparando em inteligência. São conhecidos como \"replicantes\" e utilizados como escravos na colonização e exploração de outros planetas. Mas, quando um grupo dos robôs mais evoluídos provoca um motim em uma colônia fora da Terra, este incidente faz os replicantes serem considerados ilegais na Terra, sob pena de morte. A partir de então, policiais de um esquadrão de elite conhecidos como \"Blade Runner\", têm ordem de atirar para matar em replicantes encontrados na Terra. Mas tal ato não é chamado de \"execução\" e sim de \"remoção\". Até que, em novembro de 2019, em Los Angeles, quando cinco replicantes chegam à Terra, o ex-Blade Runner, Deckard, é encarregado de caçá-los.",
         "vote_average": 7.935,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:17Z"
       },
       {
         "rank": 1,
@@ -1296,7 +1296,7 @@
         "overview": "O dono de um bar LGBTQ+ e seu vizinho conservador se envolvem em uma rivalidade feroz quando o ódio e o preconceito tomam conta de suas vidas.",
         "vote_average": 7.1,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 2,
@@ -1314,7 +1314,7 @@
         "overview": "Patrick Jane é famoso por sua habilidade de alta percepção de tudo que está ao seu redor. Ele já quase foi uma celebridade, alegando ser médium vidente, mas agora admite que fingia ter poderes paranormais. Com sua grande habilidade de observação, Patrick trabalha como consultor independente para as autoridades da Califórnia, resolvendo um número considerável de crimes complicados.",
         "vote_average": 8.424,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 3,
@@ -1332,7 +1332,7 @@
         "overview": "Após ter passado uma noite com uma mulher totalmente desconhecida, um homem acorda e encontra a tal mulher esfaqueada até a morte. Ele é acusado de a ter assassinado. As investigações policiais denunciam as relações complexas entre diversos casos que foram analisados pela polícia da cidade de Nova York nos Estados Unidos, sistema criminal, procedimentos legais e o temido purgatório de Rikers Island, é lá onde os acusados são presos em espera de seu julgamento final.",
         "vote_average": 7.986,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 4,
@@ -1350,7 +1350,7 @@
         "overview": "O veterano de guerra Cormoran Strike retorna da guerra no Afeganistão e abre uma firma de investigação particular operando em Londres.",
         "vote_average": 7.3,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 5,
@@ -1367,7 +1367,7 @@
         "overview": "Nesta série, pessoas comuns podem se preparar para os maiores momentos da vida \"ensaiando-os\" em simulações cuidadosamente elaboradas. Quando um único passo em falso pode destruir seu mundo inteiro, por que deixar a vida ao acaso?",
         "vote_average": 8.0,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 6,
@@ -1385,7 +1385,7 @@
         "overview": "Após a morte do pai, a jovem Marian Brook se muda para a Nova York de 1882 - uma cidade à beira da modernidade, onde velho e novo se chocam.",
         "vote_average": 7.733,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 7,
@@ -1401,9 +1401,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 8,
@@ -1421,7 +1421,7 @@
         "overview": "A trama se desenrola no início dos anos 2000, quando a saída de um jovem traficante da prisão coloca a Cidade de Deus novamente em disputa. Os moradores se veem presos entre traficantes, milícias e autoridades públicas, mas a necessidade de escapar desse ciclo faz com que a comunidade se una para enfrentar o opressor.",
         "vote_average": 7.6,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 9,
@@ -1438,7 +1438,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 10,
@@ -1456,7 +1456,7 @@
         "overview": "Mare Sheehan é uma detetive de uma pequena cidade na Pensilvânia que deve investigar um violento assassinato local. Conforme o lado sombrio da pequena comunidade vem à luz, a vida de Mare desmorona e relacionamentos familiares e tragédias do passado ressurgem para definir o presente.",
         "vote_average": 8.153,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:17Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       }
     ],
     "apple-tv": [
@@ -1474,9 +1474,9 @@
         "logo_path": "/up1zHj3lxwVIeFb90NyTDdblHuS.png",
         "titled_backdrop_path": "/A4aRF6f1FroOH9Ty3iZVORC4xIj.jpg",
         "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
-        "vote_average": 7.774,
+        "vote_average": 7.8,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 2,
@@ -1492,9 +1492,9 @@
         "logo_path": "/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
         "titled_backdrop_path": "/5BHjIppUPxVGuYqLI2Wkh5BBkGv.jpg",
         "overview": "Um homem determinado embarca em uma jornada arriscada e desafia probabilidades aparentemente impossíveis para realizar seu sonho de ser o primeiro a chegar ao cume do Monte Everest.",
-        "vote_average": 8.057,
+        "vote_average": 8.056,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 3,
@@ -1510,9 +1510,9 @@
         "logo_path": "/8h9rQ68DjG5nntLEHsaeH4hjjvY.png",
         "titled_backdrop_path": "/iwUOTMEHpfmNsBtGUJWzLy7Fyup.jpg",
         "overview": "Não há crimes em Washington D.C. há seis anos, graças a impressionante tecnologia que identifica os assassinos antes que eles possam cometer seus crimes. Mas quando o próprio chefe da Divisão de Pré-Crime é acusado de um futuro assassinato, ele tem apenas 36 horas para descobrir quem está querendo destruí-lo ou tornar-se-á uma vítima do sistema \"perfeito\" que ele ajudou a criar.",
-        "vote_average": 7.4,
+        "vote_average": 7.362,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 4,
@@ -1528,9 +1528,9 @@
         "logo_path": "/mw4Dcx7h9SsaLHHVv9cHSI6jsAo.png",
         "titled_backdrop_path": "/uck0WFQpedJnB1lYUmIay1oFmHe.jpg",
         "overview": "Numa vida após a morte, onde as almas têm uma semana para decidir onde passar a eternidade, Joan enfrenta a escolha impossível entre o homem com quem passou a vida e o seu primeiro amor, que morreu jovem e esperou décadas pela sua chegada.",
-        "vote_average": 7.107,
+        "vote_average": 7.106,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 5,
@@ -1546,9 +1546,9 @@
         "logo_path": "/pGv2k86yKzO4viRfKvRlYbbedQ2.png",
         "titled_backdrop_path": "/nFNCdoKCDE4Gc27iEBh5yiF7DwX.jpg",
         "overview": "Quando um piloto da Marinha dos EUA, em uma missão ultrassecreta durante a Guerra Fria, fica preso em território inimigo, sua única chance de sobreviver é formar uma aliança com um excêntrico ex-agente da KGB.",
-        "vote_average": 7.758,
+        "vote_average": 7.756,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 6,
@@ -1564,9 +1564,9 @@
         "logo_path": "/bx32mrMB4zjMyJOecU7eg57tBrB.png",
         "titled_backdrop_path": "/kUOdpZS7dvhr0As22NIgzZjDotp.jpg",
         "overview": "Sonny Hayes, a lenda do automobilismo, é persuadido a deixar a aposentadoria para liderar uma equipe de Fórmula 1 em dificuldades—e ser mentor de um jovem piloto famoso—enquanto busca mais uma oportunidade de glória.",
-        "vote_average": 7.831,
+        "vote_average": 7.8,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 7,
@@ -1582,9 +1582,9 @@
         "logo_path": "/esUzs91z0roGt4szH2xEoflUt5w.png",
         "titled_backdrop_path": "/ltrzoWNmgUxBcIbetUeclLakS5z.jpg",
         "overview": "Firme, exigente e cansada de ser tratada como um fardo, Judy Heumann faz de sua indignação uma revolução. Em 1977, ela e mais de 100 manifestantes pelos direitos das pessoas com deficiência enviam uma mensagem contundente: o sistema é deficiente, não nós.",
-        "vote_average": 6.8,
+        "vote_average": 6.768,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 8,
@@ -1602,7 +1602,7 @@
         "overview": "Peter Parker está em uma viagem de duas semanas pela Europa, ao lado de seus amigos de colégio, quando é surpreendido pela visita de Nick Fury. Convocado para mais uma missão heroica, ele precisa enfrentar vários vilões que surgem em cidades-símbolo do continente, como Londres, Paris e Veneza, e também a aparição do enigmático Mysterio.",
         "vote_average": 7.384,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 9,
@@ -1618,9 +1618,9 @@
         "logo_path": "/sfMd9iQn8tjbrdpzpDbt2SyFFgu.png",
         "titled_backdrop_path": "/swKiT81cghkiRzBrEeUaRSPfUVq.jpg",
         "overview": "Dois solucionadores rivais se cruzam quando ambos são chamados para encobrir o erro de uma importante figura pública de Nova York. Durante uma noite conturbada, eles terão que deixar de lado suas diferenças e egos para concluir o serviço.",
-        "vote_average": 6.531,
+        "vote_average": 6.53,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 10,
@@ -1637,7 +1637,7 @@
         "overview": "Quando Charlie Brown reclama sobre o sentido materialista que as pessoas dão ao Natal, Lucy sugere que ele se torne o diretor de uma peça teatral. Charlie Brown aceita, mas o que deveria ser uma lição, acaba se tornando uma experiência frustrante. Agora, ele deverá pedir a ajuda de Linus para aprender o verdadeiro sentido do Natal.",
         "vote_average": 7.693,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:18Z"
+        "fetched_at": "2026-12-16T19:14:18Z"
       },
       {
         "rank": 1,
@@ -1655,7 +1655,7 @@
         "overview": "Quando uma vítima do notório serial killer Jurek Walter reaparece viva inesperadamente, o detetive Jonah Lynn corre contra o tempo para encontrar a única pessoa que ainda está desaparecida, enquanto sua protegida, Saga Bauer, infiltra-se em segredo para obter respostas do próprio assassino.",
         "vote_average": 7.609,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 2,
@@ -1673,7 +1673,7 @@
         "overview": "Um roubo leva 12 meses para ser planejado, 12 horas para ser executado e um ladrão que não é capturado em até 12 dias nunca mais será. Ao longo de três linhas do tempo eletrizantes, um agente do FBI e um criminoso profissional travam um jogo mortal de gato e rato pela Europa.",
         "vote_average": 6.0,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 3,
@@ -1689,9 +1689,9 @@
         "logo_path": "/sII76fRFZY3vWkO5WIVj1kk40H8.png",
         "titled_backdrop_path": "/ozMADIWI1qRh5hBJ6zPoM0UjWum.jpg",
         "overview": "Um prefeito da Nova Inglaterra, tentando impulsionar o turismo, precisa lidar com estranhos acontecimentos que sugerem que sua ilha pode estar amaldiçoada.",
-        "vote_average": 8.001,
+        "vote_average": 8.004,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 4,
@@ -1709,7 +1709,7 @@
         "overview": "Este drama perspicaz acompanha uma equipe disfuncional de agentes da MI5 – e seu chefe arrogante, o notório Jackson Lamb – enquanto navegam os mistérios e ilusões do mundo da espionagem para proteger a Inglaterra de forças sinistras.",
         "vote_average": 8.1,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 5,
@@ -1725,9 +1725,9 @@
         "logo_path": "/iNudegFbTBAGBB529k7wGVivqE4.png",
         "titled_backdrop_path": "/dxr5O0Obw7mjdvGwP8iaIeKyX58.jpg",
         "overview": "Ted Lasso, um técnico de futebol americano que se muda para a Inglaterra para treinar um time de futebol, apesar da falta de experiência. Com jogadores e cidade desconfiados, será que ele vai conseguir conquistá-los?",
-        "vote_average": 8.366,
+        "vote_average": 8.365,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 6,
@@ -1745,7 +1745,7 @@
         "overview": "Mark lidera uma equipe de funcionários de escritório cujas memórias foram divididas cirurgicamente entre a vida no trabalho e a vida pessoal. Quando um colega de trabalho misterioso aparece fora do escritório, ele começa uma jornada para descobrir a verdade sobre seu trabalho.",
         "vote_average": 8.387,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 7,
@@ -1763,7 +1763,7 @@
         "overview": "Em um futuro destruído e tóxico, existe uma comunidade que vive dentro de um gigantesco silo subterrâneo com centenas de andares de profundidade. Lá, homens e mulheres vivem numa sociedade cheia de regras que acreditam existir para protegê-los.",
         "vote_average": 8.232,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 8,
@@ -1781,7 +1781,7 @@
         "overview": "Jason Dessen é sequestrado para uma versão alternativa de sua vida. Em busca de voltar para sua verdadeira família, ele embarca em uma jornada angustiante para salvá-los do inimigo mais terrível que se possa imaginar: ele mesmo.",
         "vote_average": 7.796,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 9,
@@ -1793,13 +1793,13 @@
         "tmdb_id": 248830,
         "imdb_id": "tt31710249",
         "poster_path": "/D7cxWHBj769OYsX9jpx9eb2Y9q.jpg",
-        "backdrop_path": "/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+        "backdrop_path": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
         "logo_path": "/xuCl12ui7dtUkp0hN0SSqn92kPi.png",
         "titled_backdrop_path": "/uRS08GWEE8FqYmoQcSMA1xGioW9.jpg",
         "overview": "Pryce Cahill estava rumo à elite do golfe quando uma crise em campo arruinou sua carreira. Agora, aposta tudo para treinar Santi, uma promessa adolescente com enorme potencial, e talvez se salvar.",
         "vote_average": 7.4,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 10,
@@ -1817,12 +1817,29 @@
         "overview": "Um investigador que se tornou vigilante sanitário no sul da Flórida é arrastado para um mundo de ganância e corrupção após um turista encontrar um braço decepado durante uma pescaria. E sim, há um macaco.",
         "vote_average": 7.2,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:19Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       }
     ],
     "paramount": [
       {
         "rank": 1,
+        "platform": "paramount",
+        "content_type": "movie",
+        "title": "Sonic: O Filme",
+        "original_title": "Sonic the Hedgehog",
+        "year": 2020,
+        "tmdb_id": 454626,
+        "imdb_id": "tt3794354",
+        "poster_path": "/eOC0FSGqyzcnnx7XFgLazI9nACT.jpg",
+        "backdrop_path": "/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+        "logo_path": "/qhp24e0MnwWRMI6aPSBobuPf5B4.png",
+        "overview": "Sonic, o ouriço azul mais veloz do mundo, vive isolado e sem amigos na Terra desde que precisou fugir de seu planeta natal. Todavia, ele recebe a ajuda de um policial quando o Dr. Ivo Robotinik, a mando do governo dos Estados Unidos, começa a persegui-lo.",
+        "vote_average": 7.258,
+        "source": "justwatch",
+        "fetched_at": "2026-12-16T19:14:19Z"
+      },
+      {
+        "rank": 2,
         "platform": "paramount",
         "content_type": "movie",
         "title": "Sonic 3: O Filme",
@@ -1835,12 +1852,29 @@
         "logo_path": "/HUmOuEtCnRvYfqBS9nKoNYB3xV.png",
         "titled_backdrop_path": "/ipLb0eBBJH2mkeeeUMvADZpVvnT.jpg",
         "overview": "Sonic, Knuckles e Tails se reúnem contra um novo e poderoso adversário, Shadow, um vilão misterioso com poderes diferentes de tudo que eles já enfrentaram antes. Com suas habilidades superadas em todos os sentidos, a Equipe Sonic deve buscar uma aliança improvável na esperança de parar Shadow e proteger o planeta.",
-        "vote_average": 7.585,
+        "vote_average": 7.6,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "platform": "paramount",
+        "content_type": "movie",
+        "title": "Sonic 2: O Filme",
+        "original_title": "Sonic the Hedgehog 2",
+        "year": 2022,
+        "tmdb_id": 675353,
+        "imdb_id": "tt12412888",
+        "poster_path": "/f4SvCKIUrC2cDR7Xo4k1kaGAqQ2.jpg",
+        "backdrop_path": "/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
+        "logo_path": "/bXfuHB4DIqsHRl0LAvIl1dTgMcC.png",
+        "overview": "Depois de se estabelecer em Green Hills, Sonic está pronto para mais liberdade e deixar sua marca como um herói, e Tom e Maddie concordam em deixá-lo em casa enquanto vão de férias. Mas, assim que eles se foram, Dr. Robotnik volta, desta vez com um novo parceiro, Knuckles, em busca de uma esmeralda que tem o poder de construir e destruir civilizações. Sonic se une a um novo companheiro, Tails, e juntos eles embarcam em uma jornada para encontrar a esmeralda antes que ela caia nas mãos erradas.",
+        "vote_average": 7.401,
+        "source": "justwatch",
+        "fetched_at": "2026-12-16T19:14:19Z"
+      },
+      {
+        "rank": 4,
         "platform": "paramount",
         "content_type": "movie",
         "title": "Bohemian Rhapsody",
@@ -1855,10 +1889,10 @@
         "overview": "Freddie Mercury e seus companheiros Brian May, Roger Taylor e John Deacon mudam o mundo da música para sempre ao formar a banda Queen, durante a década de 1970. Porém, quando o estilo de vida extravagante de Mercury começa a sair do controle, a banda tem que enfrentar o desafio de conciliar a fama e o sucesso com suas vidas pessoais cada vez mais complicadas.",
         "vote_average": 7.942,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
-        "rank": 3,
+        "rank": 5,
         "platform": "paramount",
         "content_type": "movie",
         "title": "Exit 8",
@@ -1871,29 +1905,12 @@
         "logo_path": "/9I6ToVD9RFNUvZomwd7kEN4mfqr.png",
         "titled_backdrop_path": "/1H9eQJTptwSdDxyyRKCcH21PoWr.jpg",
         "overview": "Um homem fica preso em uma passagem infinita de metrô e precisa encontrar a Saída 8 para escapar. Para avançar, ele deve observar tudo com atenção: se notar qualquer anomalia, deve voltar imediatamente; se não houver nada estranho, deve continuar. Porém, qualquer erro o faz retornar ao início da jornada. Será que ele alcançará seu objetivo e escapará deste corredor infinito?",
-        "vote_average": 6.981,
+        "vote_average": 6.982,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
-        "rank": 4,
-        "platform": "paramount",
-        "content_type": "movie",
-        "title": "Sonic: O Filme",
-        "original_title": "Sonic the Hedgehog",
-        "year": 2020,
-        "tmdb_id": 454626,
-        "imdb_id": "tt3794354",
-        "poster_path": "/eOC0FSGqyzcnnx7XFgLazI9nACT.jpg",
-        "backdrop_path": "/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
-        "logo_path": "/qhp24e0MnwWRMI6aPSBobuPf5B4.png",
-        "overview": "Sonic, o ouriço azul mais veloz do mundo, vive isolado e sem amigos na Terra desde que precisou fugir de seu planeta natal. Todavia, ele recebe a ajuda de um policial quando o Dr. Ivo Robotinik, a mando do governo dos Estados Unidos, começa a persegui-lo.",
-        "vote_average": 7.258,
-        "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
-      },
-      {
-        "rank": 5,
+        "rank": 6,
         "platform": "paramount",
         "content_type": "movie",
         "title": "Cidade Perdida",
@@ -1908,25 +1925,7 @@
         "overview": "Uma romancista reclusa acredita que nada seria pior que fazer a turnê do seu livro mais recente com o modelo que ilustra a capa. Tudo muda quando a autora e o modelo sofrem uma tentativa de sequestro, e, com isso, são levados para uma surpreendente aventura na selva.",
         "vote_average": 6.416,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
-      },
-      {
-        "rank": 6,
-        "platform": "paramount",
-        "content_type": "movie",
-        "title": "Aposta Máxima",
-        "original_title": "Runner Runner",
-        "year": 2013,
-        "tmdb_id": 146238,
-        "imdb_id": "tt2364841",
-        "poster_path": "/phnpqFq4qyW7hfFqSD6N4VTxALg.jpg",
-        "backdrop_path": "/hcXnnwH8DuP5jTOCLDxX3py7uwl.jpg",
-        "logo_path": "/eCXpXxfxXVjj8izKS71yoYtqv0y.png",
-        "titled_backdrop_path": "/cV8xTE47rAEE4HFZ2KK0XPKKiR8.jpg",
-        "overview": "Ritchie luta para concluir sua universidade, mas tem problemas para arcar com as despesas do curso. Ele acaba entrando de cabeça no mundo das apostas online de pôquer. Antes ele apenas apresenta o jogo para outras pessoas, mas também acaba jogando para conseguir dinheiro. Ele perde tudo, mas está convencido de que foi passado para trás. É aí que decide visitar a Costa Rica e pressionar o executivo Ivan Block. Impressionado com o jovem, o empresário acaba acolhendo Ritchie em seu negócio.",
-        "vote_average": 5.634,
-        "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 7,
@@ -1942,9 +1941,9 @@
         "logo_path": "/tnZuWWlPkYqeLpZxnUFt8XzCDbV.png",
         "titled_backdrop_path": "/AlDkNhTkn3sB0iAiYB0ZtXrXclI.jpg",
         "overview": "Vinte e seis anos depois de escaparem de um assassino mascarado suspeitosamente familiar, o Quarteto Fantástico está de volta à mira do criminoso, e nenhuma propriedade intelectual de filmes de terror está a salvo.",
-        "vote_average": 6.271,
+        "vote_average": 6.269,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 8,
@@ -1961,27 +1960,10 @@
         "overview": "No ano de 914, o príncipe Amleth testemunha o brutal assassinato de seu pai, Horvendill, por seu tio, Fjölnir, que também sequestra sua mãe. O menino foge, mas jura que voltará para vingar seu pai, salvar sua mãe e matar seu tio. Vinte anos depois, Amleth, agora um Viking, conhece uma vidente que o lembra que é chegada a hora de cumprir sua promessa.",
         "vote_average": 7.022,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 9,
-        "platform": "paramount",
-        "content_type": "movie",
-        "title": "Sonic 2: O Filme",
-        "original_title": "Sonic the Hedgehog 2",
-        "year": 2022,
-        "tmdb_id": 675353,
-        "imdb_id": "tt12412888",
-        "poster_path": "/f4SvCKIUrC2cDR7Xo4k1kaGAqQ2.jpg",
-        "backdrop_path": "/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
-        "logo_path": "/bXfuHB4DIqsHRl0LAvIl1dTgMcC.png",
-        "overview": "Depois de se estabelecer em Green Hills, Sonic está pronto para mais liberdade e deixar sua marca como um herói, e Tom e Maddie concordam em deixá-lo em casa enquanto vão de férias. Mas, assim que eles se foram, Dr. Robotnik volta, desta vez com um novo parceiro, Knuckles, em busca de uma esmeralda que tem o poder de construir e destruir civilizações. Sonic se une a um novo companheiro, Tails, e juntos eles embarcam em uma jornada para encontrar a esmeralda antes que ela caia nas mãos erradas.",
-        "vote_average": 7.401,
-        "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
-      },
-      {
-        "rank": 10,
         "platform": "paramount",
         "content_type": "movie",
         "title": "A Grande Aposta",
@@ -1994,9 +1976,26 @@
         "logo_path": "/uuUtqQf7oHpOns9M5cbo9zv6oRc.png",
         "titled_backdrop_path": "/cMpPK24IFGiEoSbuBlYqxrWDQDs.jpg",
         "overview": "Em 2008, o guru de Wall Street Michael Burry percebe que uma série de empréstimos feitos para o mercado imobiliário está em risco de inadimplência. Ele decide então apostar contra o mercado investindo mais de um bilhão de dólares dos seus investidores. Suas ações atraem a atenção do corretor Jared Vennet que percebe a oportunidade e passa a oferecê-la a seus clientes. Juntos, esses homens fazem uma fortuna tirando proveito do colapso econômico americano.",
-        "vote_average": 7.384,
+        "vote_average": 7.385,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:20Z"
+        "fetched_at": "2026-12-16T19:14:19Z"
+      },
+      {
+        "rank": 10,
+        "platform": "paramount",
+        "content_type": "movie",
+        "title": "A Mensageira",
+        "original_title": "The Courier",
+        "year": 2019,
+        "tmdb_id": 611914,
+        "imdb_id": "tt8075016",
+        "poster_path": "/jS0AYYmX64oOYJeZx0veNNnOM0X.jpg",
+        "backdrop_path": "/g4L7cBgXk5FSykoCoL4QEGjlIUy.jpg",
+        "logo_path": "/meHv9uXFvxB9DxCSUk0zZPGCRUa.png",
+        "overview": "Uma mensageira londrina descobre que seu último pacote é uma bomba de gás, apontada para a testemunha do assassinato de um lorde do crime.",
+        "vote_average": 5.973,
+        "source": "justwatch",
+        "fetched_at": "2026-12-16T19:14:19Z"
       },
       {
         "rank": 1,
@@ -2012,9 +2011,9 @@
         "logo_path": "/4IrwcNJk4yBoQZGeR9tMblrjDMG.png",
         "titled_backdrop_path": "/bGYESsI8pKzNzDhXpGh5kFXsyxF.jpg",
         "overview": "O poder está em disputa quando duas famílias do crime se chocam numa batalha que ameaça derrubar impérios e arruinar vidas. No meio está Harry Da Souza, um \"resolvedor de problemas\" que sabe bem onde a lealdade está quando as forças opostas colidem.",
-        "vote_average": 8.7,
+        "vote_average": 8.677,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 2,
@@ -2032,7 +2031,7 @@
         "overview": "Dexter Morgan acorda do coma e vai para Nova Iorque, determinado a encontrar Harrison e consertar as coisas, mas quando Angel Batista da Miami Metro chega com perguntas, Dexter percebe que seu passado está mais próximo do que nunca.",
         "vote_average": 8.546,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 3,
@@ -2048,9 +2047,9 @@
         "logo_path": "/xz9iVJuRbNsdD7KZhr9dfi8F7Gs.png",
         "titled_backdrop_path": "/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
         "overview": "Depois de cumprir 25 anos de prisão, Dwight Manfredi é exilado sem cerimônia por seu chefe da máfia para se estabelecer em Oklahoma. Dwight lentamente constrói um novo império criminoso em Tulsa.",
-        "vote_average": 8.319,
+        "vote_average": 8.318,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 4,
@@ -2068,7 +2067,7 @@
         "overview": "Com o Rancho Yellowstone no passado, Kayce Dutton junta-se aos Marshals, combinando suas habilidades como cowboy e SEAL para levar justiça a Montana. Ele e seus companheiros servem como a última linha de defesa na guerra contra a violência na região.",
         "vote_average": 8.0,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 5,
@@ -2086,7 +2085,7 @@
         "overview": "Samantha e Jay jogam cautela e dinheiro ao vento quando decidem converter uma enorme propriedade rural decadente que herdaram em uma pousada.",
         "vote_average": 8.1,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 6,
@@ -2104,7 +2103,7 @@
         "overview": "Renomado funcionário da Polícia de Miami, Dexter esconde de todos uma segunda identidade: ele é um assassino em série que mata os criminosos que a polícia não consegue prender.",
         "vote_average": 8.246,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 7,
@@ -2122,7 +2121,7 @@
         "overview": "A trama foca em um time de talentosas jogadoras de futebol do ensino médio de Nova Jersey, que viaja para Seattle por conta de um torneio nacional. No entanto, o avião que levava o grupo de atletas cai no distante deserto de Ontário, no Canadá. As jovens sobrevivem ao acidente, mas acabam presas em uma região inóspita, onde são obrigadas a se transformar em um clã selvagem se quiserem sobreviver. Com duas linhas temporais, a série salta para 2021, onde apresenta as personagens adultas tentando reconstruir suas vidas, apesar de o passado ser difícil de ignorar.",
         "vote_average": 7.4,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 8,
@@ -2140,7 +2139,7 @@
         "overview": "Mickey Fox investiga atividades criminosas e patrulha as ruas da pequena cidade de Edgewater, enquanto enfrenta seu pai ex-presidiário e um misterioso incidente envolvendo sua filha rebelde.",
         "vote_average": 7.3,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 9,
@@ -2158,19 +2157,25 @@
         "overview": "ETERNALLY YOURS é uma comédia familiar centrada em Charles e Liz, um casal de vampiros cujo romance, antes intenso e apaixonado, deu lugar a um casamento sem vida após 500 anos juntos.",
         "vote_average": 8.1,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       },
       {
         "rank": 10,
         "platform": "paramount",
         "content_type": "series",
-        "title": "The Elite: 61 Giorni All'Inferno",
-        "original_title": "The Elite: 61 Giorni All'Inferno",
+        "title": "NCIS: New York",
+        "original_title": "NCIS: New York",
         "year": 2026,
-        "tmdb_id": 345067,
-        "poster_path": "/8EZ7I6RFVhEgJGKv2dL03Omn5Zk.jpg",
+        "tmdb_id": 319800,
+        "imdb_id": "tt41814550",
+        "poster_path": "/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+        "backdrop_path": "/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+        "logo_path": "/1wcyS3C3JLbN9sipMhrDkWndoKd.png",
+        "titled_backdrop_path": "/9Us1uWwgZMi4sHFK0uNDprwgro3.jpg",
+        "overview": "O lendário agente do NCIS Sam Hanna retorna ao escritório de campo de sua cidade natal em Nova York, juntando-se a um agente malandro para liderar uma nova equipe em missões de alto risco defendendo uma das cidades e portos mais vitais do mundo.",
+        "vote_average": 6.3,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:21Z"
+        "fetched_at": "2026-12-16T19:14:20Z"
       }
     ],
     "_animes_assistidos": [
@@ -2187,9 +2192,9 @@
         "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "logo_path": "/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
         "overview": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
-        "vote_average": 7.581,
+        "vote_average": 7.588,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 64340,
         "nota_mal": 7.85,
@@ -2209,9 +2214,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 2,
         "mal_id": 61967,
         "nota_mal": 8.89,
@@ -2234,7 +2239,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 61987,
         "nota_mal": 8.58,
@@ -2257,7 +2262,7 @@
         "overview": "Elma Edvaughn nasceu em uma família prestigiosa de mestres espadachins, mas seu futuro se despedaça quando ele desperta a chamada classe \"falha\" de Cavaleiro Pesado. Deserdado e banido, ele recupera as memórias de outra vida. Munido de um conhecimento que ninguém mais possui, ele parte para reescrever seu destino e provar a força da classe \"mais fraca\".",
         "vote_average": 7.767,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 59741,
         "nota_mal": 6.8,
@@ -2280,7 +2285,7 @@
         "overview": "Rein, o Encantador, é um mago de suporte capaz de aprimorar armas e armaduras. Mas quando é demitido de sua guilda pelo simples motivo de já ter encantado tudo o que eles possuíam, ele decide retomar o poder para si mesmo... literalmente! Rein reverte todos os encantamentos que já aplicou nos equipamentos de seus companheiros de guilda, recuperando os pontos de bônus para si mesmo. Mas será que ele realmente não tem nada melhor para encantar com eles do que algumas roupas simples e uma espada de cobre?",
         "vote_average": 8.636,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 63431,
         "nota_mal": 7.32,
@@ -2303,9 +2308,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 63367,
         "nota_mal": 8.09,
@@ -2326,9 +2331,9 @@
         "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
         "logo_path": "/w8LXR83apLBS8YodzovrgpbRkA8.png",
         "overview": "Em um futuro sem sol no qual os humanos viram plantas para produzir oxigênio, um jovem desesperado passa pela transformação e descobre uma conspiração.",
-        "vote_average": 8.406,
+        "vote_average": 8.361,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 64459,
         "nota_mal": 8.29,
@@ -2350,7 +2355,7 @@
         "overview": "Se há algo que nunca é demais em um mundo de espadas e magia no estilo RPG, são pontos de magia! Seja para conjurar feitiços, aprimorar técnicas ou exibir uma habilidade incrível, você precisa gastar esses pontos para causar dano de verdade. Mas e se eles acabarem? Lent faz parte do grupo promissor conhecido como \"Perfuradores do Céu\" e, graças ao seu dom único, ele pode emprestar grandes quantidades de magia para os outros. Sem pontos de magia? Sem problemas com Lent por perto! Exceto que, agora que seus companheiros se tornaram heróis formidáveis ​​(graças à sua habilidade), sua utilidade é questionada. Expulso do grupo, Lent fica furioso... até descobrir um poder oculto em seu dom. Agora, com sua adorável e ardilosa parceira fada, ele vai recuperar cada resquício de magia de seu antigo grupo, e com juros!",
         "vote_average": 7.389,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 62922,
         "nota_mal": 6.18,
@@ -2361,6 +2366,27 @@
       },
       {
         "rank": 9,
+        "platform": "_animes_assistidos",
+        "content_type": "series",
+        "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+        "original_title": "転生貴族、鑑定スキルで成り上がる",
+        "year": 2024,
+        "tmdb_id": 237150,
+        "imdb_id": "tt31975847",
+        "poster_path": "/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
+        "backdrop_path": "/cANCBWXhNYtgq6Iu3pZmTDGBWOf.jpg",
+        "logo_path": "/aQiYM1K2rIbiblU9vnZNVBrWj7I.png",
+        "overview": "O protagonista, Ars Louvent, renasceu como o filho de um nobre que governa um pequeno domínio... Ars não era particularmente forte ou inteligente, mas nasceu com a \"Habilidade de Avaliação\", que lhe permite enxergar as habilidades e status das pessoas. Com essa habilidade única, Ars embarca em uma jornada para identificar os talentos ocultos ao seu redor, com o objetivo de elevar seu fraco domínio a um novo patamar de excelência. Sua busca por transformação levará esse herdeiro a desbravar os limites do possível!",
+        "vote_average": 7.361,
+        "source": "simkl",
+        "fetched_at": "2026-12-16T19:15:01Z",
+        "temporada": 1,
+        "mal_id": 60601,
+        "nota_mal": 7.37,
+        "poster_temporada": "/uVShM9vETFKYJJ2vjalmne7em4z.jpg"
+      },
+      {
+        "rank": 10,
         "platform": "_animes_assistidos",
         "content_type": "series",
         "title": "Firefly Wedding",
@@ -2374,39 +2400,65 @@
         "overview": "Estamos na era Meiji. Abençoada com uma herança familiar e beleza, Satoko tem como único desejo se casar pelo bem da família. Mas, de repente, um misterioso assassino vem atrás dela?! Para conseguir sair viva daquela situação, Satoko faz uma \"proposta\" ao assassino…",
         "vote_average": 8.829,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "mal_id": 63293,
         "nota_mal": 7.73,
         "proximo_ep": 11,
         "proximo_em": 1797604200,
         "novo": true,
         "poster_temporada": "/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg"
-      },
-      {
-        "rank": 10,
-        "platform": "_animes_assistidos",
-        "content_type": "series",
-        "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-        "original_title": "転生貴族、鑑定スキルで成り上がる",
-        "year": 2024,
-        "tmdb_id": 237150,
-        "imdb_id": "tt31975847",
-        "poster_path": "/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
-        "backdrop_path": "/cANCBWXhNYtgq6Iu3pZmTDGBWOf.jpg",
-        "logo_path": "/aQiYM1K2rIbiblU9vnZNVBrWj7I.png",
-        "overview": "O protagonista, Ars Louvent, renasceu como o filho de um nobre que governa um pequeno domínio... Ars não era particularmente forte ou inteligente, mas nasceu com a \"Habilidade de Avaliação\", que lhe permite enxergar as habilidades e status das pessoas. Com essa habilidade única, Ars embarca em uma jornada para identificar os talentos ocultos ao seu redor, com o objetivo de elevar seu fraco domínio a um novo patamar de excelência. Sua busca por transformação levará esse herdeiro a desbravar os limites do possível!",
-        "vote_average": 7.3,
-        "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:53Z",
-        "temporada": 1,
-        "mal_id": 60601,
-        "nota_mal": 7.37,
-        "poster_temporada": "/uVShM9vETFKYJJ2vjalmne7em4z.jpg"
       }
     ],
     "_animes_em_alta": [
       {
         "rank": 1,
+        "platform": "_animes_em_alta",
+        "content_type": "series",
+        "title": "A Returner’s Magic Should Be Special",
+        "original_title": "帰還者の魔法は特別です",
+        "year": 2023,
+        "tmdb_id": 230050,
+        "imdb_id": "tt28313387",
+        "poster_path": "/yiuyTrTGJe4I4XFgI652qSeB6Yn.jpg",
+        "backdrop_path": "/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+        "logo_path": "/ah6wYzvs50YeR5PpMUjWKCknako.png",
+        "overview": "Depois que o Reino das Sombras devastou o planeta, a humanidade depende do sucesso de apenas seis magos, incluindo Desir Herrman, um lutador analítico. Quando seus esforços finais para salvar o mundo falham, Desir fecha os olhos, esperando o fim. Mas quando ele os abre novamente, descobre que voltou 13 anos no passado, para o início de seus dias de escola. Com essa nova oportunidade, Desir pode reencontrar seus companheiros guerreiros, salvar seus entes queridos e tentar mudar o destino do mundo.",
+        "vote_average": 7.1,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:01Z",
+        "temporada": 2,
+        "mal_id": 57612,
+        "nota_mal": 6.93,
+        "proximo_ep": 12,
+        "proximo_em": 1798040700,
+        "poster_temporada": "/svwCvfLCUqc5tn85lijkKqTXQLF.jpg"
+      },
+      {
+        "rank": 2,
+        "platform": "_animes_em_alta",
+        "content_type": "series",
+        "title": "The World's Strongest Witch",
+        "original_title": "世界最強の魔女、始めました",
+        "year": 2026,
+        "tmdb_id": 321518,
+        "imdb_id": "tt43691408",
+        "poster_path": "/lsvgBC8lyMhiyK6UorRWgkjFRoM.jpg",
+        "backdrop_path": "/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
+        "logo_path": "/dJV02YybQWx1RhhEwZdTLOPy1FB.png",
+        "overview": "Depois de manifestar uma habilidade completamente inútil, Lorna se torna a vergonha de sua família e é expulsa de casa. Agora, sem ter onde cair morta, ela alcança o fundo do poço. No entanto, ela descobre como usar sua habilidade de rank SSS, chamada \"Internet\". O poder lhe fornece capacidade de conseguir uma quantidade ilimitada de itens valiosos e de facilmente adquirir equipamentos raros. Armada com um conhecimento divino, Lorna pode fazer o que bem quiser. Se pelo menos ela conseguisse descobrir o que \"KKKKKKKKK\" significa...",
+        "vote_average": 7.5,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:01Z",
+        "temporada": 1,
+        "mal_id": 64084,
+        "nota_mal": 7.07,
+        "proximo_ep": 12,
+        "proximo_em": 1798030800,
+        "novo": true,
+        "poster_temporada": "/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg"
+      },
+      {
+        "rank": 3,
         "platform": "_animes_em_alta",
         "content_type": "series",
         "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
@@ -2420,7 +2472,7 @@
         "overview": "Rein, o Encantador, é um mago de suporte capaz de aprimorar armas e armaduras. Mas quando é demitido de sua guilda pelo simples motivo de já ter encantado tudo o que eles possuíam, ele decide retomar o poder para si mesmo... literalmente! Rein reverte todos os encantamentos que já aplicou nos equipamentos de seus companheiros de guilda, recuperando os pontos de bônus para si mesmo. Mas será que ele realmente não tem nada melhor para encantar com eles do que algumas roupas simples e uma espada de cobre?",
         "vote_average": 8.636,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 63431,
         "nota_mal": 7.32,
@@ -2430,7 +2482,50 @@
         "poster_temporada": "/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
       },
       {
-        "rank": 2,
+        "rank": 4,
+        "platform": "_animes_em_alta",
+        "content_type": "series",
+        "title": "One Piece",
+        "original_title": "ワンピース",
+        "year": 1999,
+        "tmdb_id": 37854,
+        "imdb_id": "tt0388629",
+        "poster_path": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg",
+        "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+        "logo_path": "/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
+        "overview": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. \"Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!\". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!",
+        "vote_average": 8.754,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:01Z",
+        "mal_id": 21,
+        "nota_mal": 8.72,
+        "poster_temporada": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg"
+      },
+      {
+        "rank": 5,
+        "platform": "_animes_em_alta",
+        "content_type": "series",
+        "title": "Sasaki and Peeps",
+        "original_title": "佐々木とピーちゃん",
+        "year": 2024,
+        "tmdb_id": 206630,
+        "imdb_id": "tt27524116",
+        "poster_path": "/r9RT4YtQ6buH7anDT2ZbM6xBFUm.jpg",
+        "backdrop_path": "/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg",
+        "logo_path": "/wtdVpvYlnwARmdJesDEk88IQh8M.png",
+        "overview": "Sasaki é um funcionário de escritório de meia-idade que vive no Japão. Sentindo-se esgotado pelo enfadonho mundo corporativo, ele vai a um pet shop em busca de um novo companheiro. Lá, ele encontra um adorável pássaro chamado \"Peeps\" e decide levá-lo para casa. Mas Sasaki percebe rapidamente que Peeps não é um pássaro comum... ele é um mago poderoso de outro mundo! Juntos, eles embarcam em uma aventura mágica cheia de espadas e feitiçaria.",
+        "vote_average": 6.9,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:01Z",
+        "temporada": 2,
+        "mal_id": 58518,
+        "nota_mal": 7.14,
+        "proximo_ep": 12,
+        "proximo_em": 1798030800,
+        "poster_temporada": "/eN7DNrJMtbq6q3iW1HMLh1POY1R.jpg"
+      },
+      {
+        "rank": 6,
         "platform": "_animes_em_alta",
         "content_type": "series",
         "title": "Nia Liston: The Merciless Maiden",
@@ -2444,7 +2539,7 @@
         "overview": "Uma grande heroína jaz invicta em seu leito de morte, lamentando nunca ter encontrado um oponente capaz de derrotá-la. Ela jamais imaginou encontrar seu fim em outro lugar que não fosse o campo de batalha, e essa morte tranquila a faz desejar desesperadamente que tudo pudesse ter sido diferente… Mas, quando desperta subitamente no corpo da jovem e frágil Nia Liston, uma nova luta surge à sua frente. Nia é uma criança doente, o que significa que ainda tem um longo caminho a percorrer até alcançar a forma ideal de combate. Agora que recebeu uma segunda chance na vida, ela está determinada a conseguir o que deseja. Desta vez, ela vai viver (e morrer) pela batalha!",
         "vote_average": 7.6,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 63382,
         "nota_mal": 7.33,
@@ -2454,27 +2549,30 @@
         "poster_temporada": "/qcD7qC8i69yIwHmxv2FO185kd8k.jpg"
       },
       {
-        "rank": 3,
+        "rank": 7,
         "platform": "_animes_em_alta",
         "content_type": "series",
-        "title": "One Piece",
-        "original_title": "ワンピース",
-        "year": 1999,
-        "tmdb_id": 37854,
-        "imdb_id": "tt0388629",
-        "poster_path": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg",
-        "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-        "logo_path": "/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
-        "overview": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. \"Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!\". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!",
-        "vote_average": 8.8,
+        "title": "Black Clover",
+        "original_title": "ブラッククローバー",
+        "year": 2017,
+        "tmdb_id": 73223,
+        "imdb_id": "tt7441658",
+        "poster_path": "/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+        "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+        "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+        "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
+        "vote_average": 8.536,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
-        "mal_id": 21,
-        "nota_mal": 8.72,
-        "poster_temporada": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg"
+        "fetched_at": "2026-12-16T19:15:01Z",
+        "temporada": 2,
+        "mal_id": 61967,
+        "nota_mal": 8.89,
+        "proximo_ep": 12,
+        "proximo_em": 1797688800,
+        "poster_temporada": "/58NUAlo3wlBY7MWZsjmcmQqeKJl.jpg"
       },
       {
-        "rank": 4,
+        "rank": 8,
         "platform": "_animes_em_alta",
         "content_type": "series",
         "title": "Diários de uma Apotecária",
@@ -2488,7 +2586,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 61987,
         "nota_mal": 8.58,
@@ -2497,30 +2595,30 @@
         "poster_temporada": "/bFOk6trju8R5Y7af4jQmBBzOzlI.jpg"
       },
       {
-        "rank": 5,
+        "rank": 9,
         "platform": "_animes_em_alta",
         "content_type": "series",
-        "title": "Black Clover",
-        "original_title": "ブラッククローバー",
-        "year": 2017,
-        "tmdb_id": 73223,
-        "imdb_id": "tt7441658",
-        "poster_path": "/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
-        "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-        "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
-        "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "title": "The Detective Is Already Dead",
+        "original_title": "探偵はもう、死んでいる。",
+        "year": 2021,
+        "tmdb_id": 117061,
+        "imdb_id": "tt13884052",
+        "poster_path": "/5NXO5acrIa2hkDxIqFyKcVW6vca.jpg",
+        "backdrop_path": "/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
+        "logo_path": "/xW9w2SwltKRfMHEfbor60RUQabj.png",
+        "overview": "Kimihiko Kimizuka teve sua vida mudada quando se tornou assistente de um misterioso detetive conhecido como “Siesta”. Após alguns anos de missões e casos alucinantes sendo resolvidos junto a ela como seu assistente, Siesta subitamente morreu, deixando para traz Kimihiko, que voltou a sua vida tediosa de estudante. Agora no ensino médio, Kimihiko precisa aprender a lidar com o seu dia a dia sem as agitações das investigações, mesmo que seu passado com Siesta fique voltando para o provoca-lo, muito graças a irmã mais nova da detetive.",
+        "vote_average": 5.723,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 2,
-        "mal_id": 61967,
-        "nota_mal": 8.89,
+        "mal_id": 52480,
+        "nota_mal": 6.77,
         "proximo_ep": 12,
-        "proximo_em": 1797688800,
-        "poster_temporada": "/58NUAlo3wlBY7MWZsjmcmQqeKJl.jpg"
+        "proximo_em": 1798029000,
+        "poster_temporada": "/gob5oouCFv74rO3MaVAm3hKqc7r.jpg"
       },
       {
-        "rank": 6,
+        "rank": 10,
         "platform": "_animes_em_alta",
         "content_type": "series",
         "title": "Even the Student Council Has Its Holes!",
@@ -2534,7 +2632,7 @@
         "overview": "Ume Mizunoe, estudante do primeiro ano do ensino médio no Colégio Particular de Fujinari, é excelente em japonês, mas suas notas abaixo da média em disciplinas de exatas podem afetar seu futuro na educação. Ume entra para o conselho estudantil em uma tentativa de melhorar seu saldo acadêmico, mas lá descobre que as integrantes são pra lá de estranhas.",
         "vote_average": 8.7,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
+        "fetched_at": "2026-12-16T19:15:01Z",
         "temporada": 1,
         "mal_id": 61578,
         "nota_mal": 7.83,
@@ -2542,101 +2640,6 @@
         "proximo_em": 1797694200,
         "novo": true,
         "poster_temporada": "/6QKKFrBvlw8jlBe5QiGte2Te34w.jpg"
-      },
-      {
-        "rank": 7,
-        "platform": "_animes_em_alta",
-        "content_type": "series",
-        "title": "Chitose Is in the Ramune Bottle",
-        "original_title": "千歳くんはラムネ瓶のなか",
-        "year": 2025,
-        "tmdb_id": 261343,
-        "imdb_id": "tt35769369",
-        "poster_path": "/xCsz0dWkpoya5XK3y2UaEkXnin5.jpg",
-        "backdrop_path": "/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
-        "logo_path": "/ukWiOIWceHNGiS81CurwkfOSwWc.png",
-        "overview": "Ser popular não é fácil. É difícil superar Saku Chitose. O garoto mais popular da escola? Confere. Uma reputação inabalável, capaz de resistir até aos ataques mais ferozes online? Confere. Um grupo de amigos incrivelmente bonitos? Confere. Mas quando um professor pede sua ajuda para trazer de volta um estudante que está em seu quarto há meses, o mundo perfeito de Saku nunca mais será o mesmo!",
-        "vote_average": 7.6,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
-        "temporada": 1,
-        "mal_id": 62484,
-        "nota_mal": 7.56,
-        "proximo_ep": 11,
-        "proximo_em": 1797948000,
-        "poster_temporada": "/7tpcFkOpLcWkJU6mV5ooJyHA3DR.jpg"
-      },
-      {
-        "rank": 8,
-        "platform": "_animes_em_alta",
-        "content_type": "series",
-        "title": "The Cold Sato-san is Only Sweet to Me",
-        "original_title": "塩対応の佐藤さんが俺にだけ甘い",
-        "year": 2026,
-        "tmdb_id": 316891,
-        "imdb_id": "tt43691365",
-        "poster_path": "/c1YUQPXPLf9jJLGRFxUD9fOLQ6t.jpg",
-        "backdrop_path": "/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
-        "logo_path": "/x7SnoIng0q5GyAO9AN8QhX6JPEi.png",
-        "overview": "Apesar de sua postura fria, Koharu Sato começa a mostrar sua verdadeira personalidade a uma colega de classe após um encontro casual.",
-        "vote_average": 6.0,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
-        "temporada": 1,
-        "mal_id": 63754,
-        "nota_mal": 6.46,
-        "proximo_ep": 12,
-        "proximo_em": 1797944400,
-        "novo": true,
-        "poster_temporada": "/eInC49veg0lHg13BaBiKmQiPk6U.jpg"
-      },
-      {
-        "rank": 9,
-        "platform": "_animes_em_alta",
-        "content_type": "series",
-        "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-        "original_title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-        "year": 2026,
-        "tmdb_id": 313068,
-        "imdb_id": "tt43650300",
-        "poster_path": "/7VjZRZD5sHjsIaoNiUiXzO0qC10.jpg",
-        "backdrop_path": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
-        "logo_path": "/5D9kwwmONWYhWiAAL0jMZ83Skgz.png",
-        "overview": "\"Eu quero que você faça uma poção do amor\". É assim que, depois de alimentar um amor por quatro anos, a Bruxa Bondosa do Lago acaba com seu coração partido. Para aumentar o pouco tempo que resta para seu crush partir pra outra, Rose envia Harij, o apaixonante cavaleiro real, em uma jornada em busca dos ingredientes da poção. Isso faz com que ela ganhe ainda mais atenção do que imaginava, já que ele a visita todos os dias para... alimentá-la?",
-        "vote_average": 8.5,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
-        "temporada": 1,
-        "mal_id": 63409,
-        "nota_mal": 7.78,
-        "proximo_ep": 12,
-        "proximo_em": 1797856200,
-        "novo": true,
-        "poster_temporada": "/96ywNgKOgciVt33MFTaRLBg8Xnd.jpg"
-      },
-      {
-        "rank": 10,
-        "platform": "_animes_em_alta",
-        "content_type": "series",
-        "title": "So What's Wrong with Getting Reborn as a Goblin?",
-        "original_title": "転生ゴブリンだけど質問ある？",
-        "year": 2026,
-        "tmdb_id": 316694,
-        "imdb_id": "tt43691383",
-        "poster_path": "/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
-        "backdrop_path": "/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
-        "logo_path": "/rrfcUelVro1vO4vR9ZjE2vrUKNe.png",
-        "overview": "A vida de Akira é cheia de reviravoltas: de assalariado japonês a duende reencarnado e, finalmente, a duende aristocrata reconhecido! Ele fez um grande progresso na aceitação dos duendes na sociedade, mas nem todos são seduzidos pelo seu charme. Quatro famílias aristocráticas se recusaram a aceitar que um monstro humilde se juntasse a elas e se uniram para derrubá-lo. Akira demonstrou força e liderança incríveis, mas será que ele conseguirá acompanhar as maquinações políticas dessa nova “aliança anti-goblins”?",
-        "vote_average": 9.1,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:54Z",
-        "temporada": 1,
-        "mal_id": 63712,
-        "nota_mal": 6.49,
-        "proximo_ep": 12,
-        "proximo_em": 1797858000,
-        "novo": true,
-        "poster_temporada": "/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg"
       }
     ],
     "_animes_novos": [
@@ -2644,25 +2647,25 @@
         "rank": 1,
         "platform": "_animes_novos",
         "content_type": "series",
-        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-        "original_title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+        "title": "The World's Strongest Witch",
+        "original_title": "世界最強の魔女、始めました",
         "year": 2026,
-        "tmdb_id": 313346,
-        "imdb_id": "tt43691412",
-        "poster_path": "/lEUUMZ8zylAPP797UMugdYjuxRP.jpg",
-        "backdrop_path": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-        "logo_path": "/icq6GuO0cxICLRiL6RYlen7h3UW.png",
-        "overview": "Rein, o Encantador, é um mago de suporte capaz de aprimorar armas e armaduras. Mas quando é demitido de sua guilda pelo simples motivo de já ter encantado tudo o que eles possuíam, ele decide retomar o poder para si mesmo... literalmente! Rein reverte todos os encantamentos que já aplicou nos equipamentos de seus companheiros de guilda, recuperando os pontos de bônus para si mesmo. Mas será que ele realmente não tem nada melhor para encantar com eles do que algumas roupas simples e uma espada de cobre?",
-        "vote_average": 8.636,
+        "tmdb_id": 321518,
+        "imdb_id": "tt43691408",
+        "poster_path": "/lsvgBC8lyMhiyK6UorRWgkjFRoM.jpg",
+        "backdrop_path": "/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
+        "logo_path": "/dJV02YybQWx1RhhEwZdTLOPy1FB.png",
+        "overview": "Depois de manifestar uma habilidade completamente inútil, Lorna se torna a vergonha de sua família e é expulsa de casa. Agora, sem ter onde cair morta, ela alcança o fundo do poço. No entanto, ela descobre como usar sua habilidade de rank SSS, chamada \"Internet\". O poder lhe fornece capacidade de conseguir uma quantidade ilimitada de itens valiosos e de facilmente adquirir equipamentos raros. Armada com um conhecimento divino, Lorna pode fazer o que bem quiser. Se pelo menos ela conseguisse descobrir o que \"KKKKKKKKK\" significa...",
+        "vote_average": 7.5,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
-        "mal_id": 63431,
-        "nota_mal": 7.32,
+        "mal_id": 64084,
+        "nota_mal": 7.07,
         "proximo_ep": 12,
-        "proximo_em": 1797951600,
+        "proximo_em": 1798030800,
         "novo": true,
-        "poster_temporada": "/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
+        "poster_temporada": "/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg"
       },
       {
         "rank": 2,
@@ -2677,9 +2680,9 @@
         "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "logo_path": "/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
         "overview": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
-        "vote_average": 7.581,
+        "vote_average": 7.588,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
         "mal_id": 64340,
         "nota_mal": 7.85,
@@ -2688,6 +2691,30 @@
       },
       {
         "rank": 3,
+        "platform": "_animes_novos",
+        "content_type": "series",
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "original_title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+        "year": 2026,
+        "tmdb_id": 313346,
+        "imdb_id": "tt43691412",
+        "poster_path": "/lEUUMZ8zylAPP797UMugdYjuxRP.jpg",
+        "backdrop_path": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+        "logo_path": "/icq6GuO0cxICLRiL6RYlen7h3UW.png",
+        "overview": "Rein, o Encantador, é um mago de suporte capaz de aprimorar armas e armaduras. Mas quando é demitido de sua guilda pelo simples motivo de já ter encantado tudo o que eles possuíam, ele decide retomar o poder para si mesmo... literalmente! Rein reverte todos os encantamentos que já aplicou nos equipamentos de seus companheiros de guilda, recuperando os pontos de bônus para si mesmo. Mas será que ele realmente não tem nada melhor para encantar com eles do que algumas roupas simples e uma espada de cobre?",
+        "vote_average": 8.636,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:02Z",
+        "temporada": 1,
+        "mal_id": 63431,
+        "nota_mal": 7.32,
+        "proximo_ep": 12,
+        "proximo_em": 1797951600,
+        "novo": true,
+        "poster_temporada": "/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
+      },
+      {
+        "rank": 4,
         "platform": "_animes_novos",
         "content_type": "series",
         "title": "Nia Liston: The Merciless Maiden",
@@ -2701,7 +2728,7 @@
         "overview": "Uma grande heroína jaz invicta em seu leito de morte, lamentando nunca ter encontrado um oponente capaz de derrotá-la. Ela jamais imaginou encontrar seu fim em outro lugar que não fosse o campo de batalha, e essa morte tranquila a faz desejar desesperadamente que tudo pudesse ter sido diferente… Mas, quando desperta subitamente no corpo da jovem e frágil Nia Liston, uma nova luta surge à sua frente. Nia é uma criança doente, o que significa que ainda tem um longo caminho a percorrer até alcançar a forma ideal de combate. Agora que recebeu uma segunda chance na vida, ela está determinada a conseguir o que deseja. Desta vez, ela vai viver (e morrer) pela batalha!",
         "vote_average": 7.6,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
         "mal_id": 63382,
         "nota_mal": 7.33,
@@ -2709,30 +2736,6 @@
         "proximo_em": 1797942300,
         "novo": true,
         "poster_temporada": "/qcD7qC8i69yIwHmxv2FO185kd8k.jpg"
-      },
-      {
-        "rank": 4,
-        "platform": "_animes_novos",
-        "content_type": "series",
-        "title": "Even the Student Council Has Its Holes!",
-        "original_title": "生徒会にも穴はある！",
-        "year": 2026,
-        "tmdb_id": 283938,
-        "imdb_id": "tt43650242",
-        "poster_path": "/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
-        "backdrop_path": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
-        "logo_path": "/bKvyj38ZrE7KWWh5iwQfc8jvm3k.png",
-        "overview": "Ume Mizunoe, estudante do primeiro ano do ensino médio no Colégio Particular de Fujinari, é excelente em japonês, mas suas notas abaixo da média em disciplinas de exatas podem afetar seu futuro na educação. Ume entra para o conselho estudantil em uma tentativa de melhorar seu saldo acadêmico, mas lá descobre que as integrantes são pra lá de estranhas.",
-        "vote_average": 8.7,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
-        "temporada": 1,
-        "mal_id": 61578,
-        "nota_mal": 7.83,
-        "proximo_ep": 11,
-        "proximo_em": 1797694200,
-        "novo": true,
-        "poster_temporada": "/6QKKFrBvlw8jlBe5QiGte2Te34w.jpg"
       },
       {
         "rank": 5,
@@ -2747,9 +2750,9 @@
         "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
         "logo_path": "/w8LXR83apLBS8YodzovrgpbRkA8.png",
         "overview": "Em um futuro sem sol no qual os humanos viram plantas para produzir oxigênio, um jovem desesperado passa pela transformação e descobre uma conspiração.",
-        "vote_average": 8.406,
+        "vote_average": 8.361,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
         "mal_id": 64459,
         "nota_mal": 8.29,
@@ -2760,25 +2763,25 @@
         "rank": 6,
         "platform": "_animes_novos",
         "content_type": "series",
-        "title": "The Cold Sato-san is Only Sweet to Me",
-        "original_title": "塩対応の佐藤さんが俺にだけ甘い",
+        "title": "Even the Student Council Has Its Holes!",
+        "original_title": "生徒会にも穴はある！",
         "year": 2026,
-        "tmdb_id": 316891,
-        "imdb_id": "tt43691365",
-        "poster_path": "/c1YUQPXPLf9jJLGRFxUD9fOLQ6t.jpg",
-        "backdrop_path": "/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
-        "logo_path": "/x7SnoIng0q5GyAO9AN8QhX6JPEi.png",
-        "overview": "Apesar de sua postura fria, Koharu Sato começa a mostrar sua verdadeira personalidade a uma colega de classe após um encontro casual.",
-        "vote_average": 6.0,
+        "tmdb_id": 283938,
+        "imdb_id": "tt43650242",
+        "poster_path": "/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
+        "backdrop_path": "/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+        "logo_path": "/bKvyj38ZrE7KWWh5iwQfc8jvm3k.png",
+        "overview": "Ume Mizunoe, estudante do primeiro ano do ensino médio no Colégio Particular de Fujinari, é excelente em japonês, mas suas notas abaixo da média em disciplinas de exatas podem afetar seu futuro na educação. Ume entra para o conselho estudantil em uma tentativa de melhorar seu saldo acadêmico, mas lá descobre que as integrantes são pra lá de estranhas.",
+        "vote_average": 8.7,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
-        "mal_id": 63754,
-        "nota_mal": 6.46,
-        "proximo_ep": 12,
-        "proximo_em": 1797944400,
+        "mal_id": 61578,
+        "nota_mal": 7.83,
+        "proximo_ep": 11,
+        "proximo_em": 1797694200,
         "novo": true,
-        "poster_temporada": "/eInC49veg0lHg13BaBiKmQiPk6U.jpg"
+        "poster_temporada": "/6QKKFrBvlw8jlBe5QiGte2Te34w.jpg"
       },
       {
         "rank": 7,
@@ -2795,10 +2798,10 @@
         "overview": "\"Eu quero que você faça uma poção do amor\". É assim que, depois de alimentar um amor por quatro anos, a Bruxa Bondosa do Lago acaba com seu coração partido. Para aumentar o pouco tempo que resta para seu crush partir pra outra, Rose envia Harij, o apaixonante cavaleiro real, em uma jornada em busca dos ingredientes da poção. Isso faz com que ela ganhe ainda mais atenção do que imaginava, já que ele a visita todos os dias para... alimentá-la?",
         "vote_average": 8.5,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
         "mal_id": 63409,
-        "nota_mal": 7.78,
+        "nota_mal": 7.79,
         "proximo_ep": 12,
         "proximo_em": 1797856200,
         "novo": true,
@@ -2808,28 +2811,52 @@
         "rank": 8,
         "platform": "_animes_novos",
         "content_type": "series",
-        "title": "So What's Wrong with Getting Reborn as a Goblin?",
-        "original_title": "転生ゴブリンだけど質問ある？",
+        "title": "The Cold Sato-san is Only Sweet to Me",
+        "original_title": "塩対応の佐藤さんが俺にだけ甘い",
         "year": 2026,
-        "tmdb_id": 316694,
-        "imdb_id": "tt43691383",
-        "poster_path": "/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
-        "backdrop_path": "/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
-        "logo_path": "/rrfcUelVro1vO4vR9ZjE2vrUKNe.png",
-        "overview": "A vida de Akira é cheia de reviravoltas: de assalariado japonês a duende reencarnado e, finalmente, a duende aristocrata reconhecido! Ele fez um grande progresso na aceitação dos duendes na sociedade, mas nem todos são seduzidos pelo seu charme. Quatro famílias aristocráticas se recusaram a aceitar que um monstro humilde se juntasse a elas e se uniram para derrubá-lo. Akira demonstrou força e liderança incríveis, mas será que ele conseguirá acompanhar as maquinações políticas dessa nova “aliança anti-goblins”?",
-        "vote_average": 9.1,
+        "tmdb_id": 316891,
+        "imdb_id": "tt43691365",
+        "poster_path": "/c1YUQPXPLf9jJLGRFxUD9fOLQ6t.jpg",
+        "backdrop_path": "/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
+        "logo_path": "/x7SnoIng0q5GyAO9AN8QhX6JPEi.png",
+        "overview": "Apesar de sua postura fria, Koharu Sato começa a mostrar sua verdadeira personalidade a uma colega de classe após um encontro casual.",
+        "vote_average": 6.0,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
-        "mal_id": 63712,
-        "nota_mal": 6.49,
+        "mal_id": 63754,
+        "nota_mal": 6.45,
         "proximo_ep": 12,
-        "proximo_em": 1797858000,
+        "proximo_em": 1797944400,
         "novo": true,
-        "poster_temporada": "/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg"
+        "poster_temporada": "/eInC49veg0lHg13BaBiKmQiPk6U.jpg"
       },
       {
         "rank": 9,
+        "platform": "_animes_novos",
+        "content_type": "series",
+        "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+        "original_title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+        "year": 2026,
+        "tmdb_id": 283692,
+        "imdb_id": "tt41298100",
+        "poster_path": "/l2bXeBO6f2ZXgKh0ipYKyeMT98v.jpg",
+        "backdrop_path": "/k5G4ALskmO8GcSOO3fN8fePa9Ny.jpg",
+        "logo_path": "/2n7hXr6wbzFwwJ0rWLiEkQHZByy.png",
+        "overview": "Quando Satou Takahiro é levado para longe de sua vida comum até o mundo de fantasia do seu jogo favorito, um universo de batalhas espaciais, colônias interestelares e perigo na vastidão do espaço exterior o espera. Logo, ele está vivendo como \"Hiro\", o mercenário, com uma nave espacial e uma garota em cada braço! Existem piratas espaciais, meninas para resgatar e problemas para enfrentar. Hiro vai viver sua nova vida ao máximo!",
+        "vote_average": 7.4,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:02Z",
+        "temporada": 1,
+        "mal_id": 60948,
+        "nota_mal": 6.78,
+        "proximo_ep": 12,
+        "proximo_em": 1797769800,
+        "novo": true,
+        "poster_temporada": "/uF5ls69ae5oskSCGcEGtXgwHy6N.jpg"
+      },
+      {
+        "rank": 10,
         "platform": "_animes_novos",
         "content_type": "series",
         "title": "Full Clearing Another World under a Goddess with Zero Believers",
@@ -2843,7 +2870,7 @@
         "overview": "Makoto Takatsuki é um estudante comum do ensino médio e um jogador hardcore de RPG. No entanto, sua vida deixa de ser “normal” quando toda a sua turma se envolve em um acidente de ônibus e acaba transportada para outro mundo. Deuses poderosos governam essa estranha terra repleta de magia e monstros, e cada recém-chegado recebe atributos elevados e habilidades únicas. Bem... quase todos. Os atributos de Makoto são patéticos, e suas habilidades são extremamente fracas em comparação às de seus colegas... Ele acaba até mesmo preso à classe de mago aprendiz. Para piorar, descobre que tem apenas dez anos de vida pela frente. Por sorte, Makoto logo conhece Noah, uma deusa menor que aparece em seus sonhos e pede que ele se torne seu primeiro fiel. Com a ajuda das bênçãos de Noah e de uma arma divina, Makoto busca se tornar forte o bastante para resgatar sua deusa da masmorra onde ela está aprisionada.",
         "vote_average": 7.0,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "temporada": 1,
         "mal_id": 63292,
         "nota_mal": 6.51,
@@ -2851,29 +2878,6 @@
         "proximo_em": 1797777000,
         "novo": true,
         "poster_temporada": "/uha8sWzbhmdukh3UJ5vGFExubNQ.jpg"
-      },
-      {
-        "rank": 10,
-        "platform": "_animes_novos",
-        "content_type": "series",
-        "title": "Firefly Wedding",
-        "original_title": "ホタルの嫁入り",
-        "year": 2026,
-        "tmdb_id": 320909,
-        "imdb_id": "tt39394153",
-        "poster_path": "/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
-        "backdrop_path": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
-        "logo_path": "/jF0Y73x1pWq6noava9Cp900i8Tm.png",
-        "overview": "Estamos na era Meiji. Abençoada com uma herança familiar e beleza, Satoko tem como único desejo se casar pelo bem da família. Mas, de repente, um misterioso assassino vem atrás dela?! Para conseguir sair viva daquela situação, Satoko faz uma \"proposta\" ao assassino…",
-        "vote_average": 8.829,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:55Z",
-        "mal_id": 63293,
-        "nota_mal": 7.73,
-        "proximo_ep": 11,
-        "proximo_em": 1797604200,
-        "novo": true,
-        "poster_temporada": "/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg"
       }
     ],
     "_animes_br": [
@@ -2891,9 +2895,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/w5ai45092PIlV1Vbt7kswry2C03.jpg"
       },
       {
@@ -2911,7 +2915,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg"
       },
       {
@@ -2927,9 +2931,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg"
       },
       {
@@ -2947,7 +2951,7 @@
         "overview": "Titãs estão quase exterminando a raça humana. Porém alguns estão dispostos a formar um exército de ataque aos seres assassinos. O jovem Eren, após ver sua mãe ser devorada por um titã, decide que não deixará nenhum deles vivo e buscará sua vingança completa.",
         "vote_average": 8.7,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/8aMqmB5xSblsZc7bLMEhE28yHa2.jpg"
       },
       {
@@ -2963,9 +2967,9 @@
         "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
         "logo_path": "/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
         "overview": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. \"Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!\". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!",
-        "vote_average": 8.8,
+        "vote_average": 8.754,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg"
       },
       {
@@ -2981,9 +2985,9 @@
         "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "logo_path": "/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
         "overview": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
-        "vote_average": 7.581,
+        "vote_average": 7.588,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg"
       },
       {
@@ -2999,9 +3003,9 @@
         "backdrop_path": "/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
         "logo_path": "/s4c20xXgSDjbYAcpKchuWRU3zuR.png",
         "overview": "O super-herói mais forte do mundo pode matar qualquer um com um só golpe. Mas, com uma vida sem desafios, ele sofre com o tédio e a depressão.",
-        "vote_average": 8.357,
+        "vote_average": 8.355,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg"
       },
       {
@@ -3020,7 +3024,7 @@
         "overview": "Sofrimento, arrependimento, vergonha: os sentimentos negativos dos humanos tornam-se Maldições, causando terríveis acidentes que podem levar até mesmo à morte. E pra piorar, Maldições só podem ser exorcizadas por outras Maldições. Certo dia, para salvar amigos que estavam sendo atacados por Maldições, Yuji Itadori engole o dedo do Ryomen-Sukuna, absorvendo sua Maldição. Ele então decide se matricular no Colégio Técnico de Feitiçaria de Tóquio, uma organização que combate as Maldições... e assim começa a heróica lenda do garoto que tornou-se uma Maldição para exorcizar uma Maldição.",
         "vote_average": 8.6,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/8R1mMSC1gX1cg5ed7ns49JOEqw3.jpg"
       },
       {
@@ -3038,7 +3042,7 @@
         "overview": "Monstros amedrontadores, criaturas exóticas, riquezas vastas, tesouros misteriosos, terras vis e terras inexploradas... Gon parte em uma aventura para se tornar um caçador profissional que arrisca a própria vida em busca do desconhecido. Pelo caminho, ele conhece outros participantes da Prova dos Caçadores: Kurapika, Leorio e Killua. Será Gon capaz de vencer os grandes desafios da Prova de Caçadores e se tornar o melhor do mundo? Esta jornada selvagem e épica está prestes a começar!!",
         "vote_average": 8.665,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/i2EEr2uBvRlAwJ8d8zTG2Y19mIa.jpg"
       },
       {
@@ -3056,7 +3060,7 @@
         "overview": "O descaso com as leis da alquimia tomou dois dos membros de Edward Elric e deixou a alma de Alphonse presa a uma armadura. Para recuperar o que perderam, os irmãos procuram a Pedra Filosofal. O exército corrupto, os homúnculos, alquimistas estrangeiros... Inimigos e aliados alterarão o curso dos irmãos Elric, mas nada conseguirá mudar seu propósito ou romper o elo entre os dois.",
         "vote_average": 8.719,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/5ZFUEOULaVml7pQuXxhpR2SmVUw.jpg"
       }
     ],
@@ -3074,9 +3078,9 @@
         "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "logo_path": "/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
         "overview": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
-        "vote_average": 7.581,
+        "vote_average": 7.588,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 64340,
         "poster_temporada": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg"
@@ -3094,9 +3098,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 2,
         "mal_id": 61967,
         "poster_temporada": "/58NUAlo3wlBY7MWZsjmcmQqeKJl.jpg"
@@ -3116,7 +3120,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 61987,
         "poster_temporada": "/bFOk6trju8R5Y7af4jQmBBzOzlI.jpg"
@@ -3136,7 +3140,7 @@
         "overview": "Elma Edvaughn nasceu em uma família prestigiosa de mestres espadachins, mas seu futuro se despedaça quando ele desperta a chamada classe \"falha\" de Cavaleiro Pesado. Deserdado e banido, ele recupera as memórias de outra vida. Munido de um conhecimento que ninguém mais possui, ele parte para reescrever seu destino e provar a força da classe \"mais fraca\".",
         "vote_average": 7.767,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 59741,
         "poster_temporada": "/bADzMfofNWYdxLnlqNuMkO6du34.jpg"
@@ -3156,7 +3160,7 @@
         "overview": "Rein, o Encantador, é um mago de suporte capaz de aprimorar armas e armaduras. Mas quando é demitido de sua guilda pelo simples motivo de já ter encantado tudo o que eles possuíam, ele decide retomar o poder para si mesmo... literalmente! Rein reverte todos os encantamentos que já aplicou nos equipamentos de seus companheiros de guilda, recuperando os pontos de bônus para si mesmo. Mas será que ele realmente não tem nada melhor para encantar com eles do que algumas roupas simples e uma espada de cobre?",
         "vote_average": 8.636,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 63431,
         "poster_temporada": "/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
@@ -3175,9 +3179,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 63367,
         "poster_temporada": "/jwWZ0qQeHlhLrdu30uM7uLxnbiP.jpg"
@@ -3195,9 +3199,9 @@
         "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
         "logo_path": "/w8LXR83apLBS8YodzovrgpbRkA8.png",
         "overview": "Em um futuro sem sol no qual os humanos viram plantas para produzir oxigênio, um jovem desesperado passa pela transformação e descobre uma conspiração.",
-        "vote_average": 8.406,
+        "vote_average": 8.361,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 64459,
         "poster_temporada": "/7d4C8y7NwsrEQfjG3cD9PDSmwH3.jpg"
@@ -3217,13 +3221,33 @@
         "overview": "Se há algo que nunca é demais em um mundo de espadas e magia no estilo RPG, são pontos de magia! Seja para conjurar feitiços, aprimorar técnicas ou exibir uma habilidade incrível, você precisa gastar esses pontos para causar dano de verdade. Mas e se eles acabarem? Lent faz parte do grupo promissor conhecido como \"Perfuradores do Céu\" e, graças ao seu dom único, ele pode emprestar grandes quantidades de magia para os outros. Sem pontos de magia? Sem problemas com Lent por perto! Exceto que, agora que seus companheiros se tornaram heróis formidáveis ​​(graças à sua habilidade), sua utilidade é questionada. Expulso do grupo, Lent fica furioso... até descobrir um poder oculto em seu dom. Agora, com sua adorável e ardilosa parceira fada, ele vai recuperar cada resquício de magia de seu antigo grupo, e com juros!",
         "vote_average": 7.389,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 62922,
         "poster_temporada": "/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg"
       },
       {
         "rank": 9,
+        "platform": "_animes_mundo",
+        "content_type": "series",
+        "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+        "original_title": "転生貴族、鑑定スキルで成り上がる",
+        "year": 2024,
+        "tmdb_id": 237150,
+        "imdb_id": "tt31975847",
+        "poster_path": "/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
+        "backdrop_path": "/cANCBWXhNYtgq6Iu3pZmTDGBWOf.jpg",
+        "logo_path": "/aQiYM1K2rIbiblU9vnZNVBrWj7I.png",
+        "overview": "O protagonista, Ars Louvent, renasceu como o filho de um nobre que governa um pequeno domínio... Ars não era particularmente forte ou inteligente, mas nasceu com a \"Habilidade de Avaliação\", que lhe permite enxergar as habilidades e status das pessoas. Com essa habilidade única, Ars embarca em uma jornada para identificar os talentos ocultos ao seu redor, com o objetivo de elevar seu fraco domínio a um novo patamar de excelência. Sua busca por transformação levará esse herdeiro a desbravar os limites do possível!",
+        "vote_average": 7.361,
+        "source": "simkl",
+        "fetched_at": "2026-12-16T19:15:03Z",
+        "temporada": 1,
+        "mal_id": 60601,
+        "poster_temporada": "/uVShM9vETFKYJJ2vjalmne7em4z.jpg"
+      },
+      {
+        "rank": 10,
         "platform": "_animes_mundo",
         "content_type": "series",
         "title": "Firefly Wedding",
@@ -3237,29 +3261,9 @@
         "overview": "Estamos na era Meiji. Abençoada com uma herança familiar e beleza, Satoko tem como único desejo se casar pelo bem da família. Mas, de repente, um misterioso assassino vem atrás dela?! Para conseguir sair viva daquela situação, Satoko faz uma \"proposta\" ao assassino…",
         "vote_average": 8.829,
         "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "mal_id": 63293,
         "poster_temporada": "/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg"
-      },
-      {
-        "rank": 10,
-        "platform": "_animes_mundo",
-        "content_type": "series",
-        "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
-        "original_title": "転生貴族、鑑定スキルで成り上がる",
-        "year": 2024,
-        "tmdb_id": 237150,
-        "imdb_id": "tt31975847",
-        "poster_path": "/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
-        "backdrop_path": "/cANCBWXhNYtgq6Iu3pZmTDGBWOf.jpg",
-        "logo_path": "/aQiYM1K2rIbiblU9vnZNVBrWj7I.png",
-        "overview": "O protagonista, Ars Louvent, renasceu como o filho de um nobre que governa um pequeno domínio... Ars não era particularmente forte ou inteligente, mas nasceu com a \"Habilidade de Avaliação\", que lhe permite enxergar as habilidades e status das pessoas. Com essa habilidade única, Ars embarca em uma jornada para identificar os talentos ocultos ao seu redor, com o objetivo de elevar seu fraco domínio a um novo patamar de excelência. Sua busca por transformação levará esse herdeiro a desbravar os limites do possível!",
-        "vote_average": 7.3,
-        "source": "simkl",
-        "fetched_at": "2026-12-16T04:01:57Z",
-        "temporada": 1,
-        "mal_id": 60601,
-        "poster_temporada": "/uVShM9vETFKYJJ2vjalmne7em4z.jpg"
       }
     ],
     "_animes_avaliados": [
@@ -3278,7 +3282,7 @@
         "overview": "A saga que se inicia na Inglaterra do século XIX, contando a rivalidade entre Jonathan Joestar, um jovem aristocrata, e Dio Brando, um garoto plebeu que foi acolhido pelo pai de Jonathan quando tornou-se órfão. Insatisfeito com sua posição social, a ambição insaciável e o desejo de dominação de Dio o levam a estudar os poderes sobrenaturais de uma antiga máscara asteca de pedra presente na mansão dos Joestar - um artefato que mudará para sempre o destino de Dio e das futuras gerações dos Joestar.",
         "vote_average": 8.54,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 6,
         "mal_id": 61469,
         "nota_mal": 9.0,
@@ -3297,9 +3301,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 2,
         "mal_id": 61967,
         "nota_mal": 8.89,
@@ -3318,9 +3322,9 @@
         "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
         "logo_path": "/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
         "overview": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. \"Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!\". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!",
-        "vote_average": 8.8,
+        "vote_average": 8.754,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "mal_id": 21,
         "nota_mal": 8.72,
         "poster_temporada": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg"
@@ -3340,7 +3344,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 61987,
         "nota_mal": 8.58,
@@ -3361,7 +3365,7 @@
         "overview": "Koyuki não consegue se conectar com as pessoas e curte ficar sozinha na escola. Até que Minato aparece e faz de tudo para quebrar o gelo.",
         "vote_average": 8.7,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 2,
         "mal_id": 64534,
         "nota_mal": 8.46,
@@ -3382,7 +3386,7 @@
         "overview": "Ashito Aoi é um adolescente que mora no interior do Japão e é o artilheiro de um time de várzea. Após perder a final do torneio sub-15, ele é recrutado por Tatsuya Fukuda, técnico da categoria de base do Tokyo City Esperion FC, um dos maiores times da J-League, a primeira divisão do campeonato japonês. Tatsuya quer transformar o Esperion em um time de calibre mundial, e encontra em Ashito um talento a ser refinado e desenvolvido. Ao ouvir isso, Ashito aceita a oferta e decide se candidatar para a peneira. Perda, amadurecimento e amizade não faltam nesta obra cheia de espírito juvenil!",
         "vote_average": 7.9,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 2,
         "mal_id": 61603,
         "nota_mal": 8.34,
@@ -3403,7 +3407,7 @@
         "overview": "Taiki joga badminton, mas sempre admirou de longe a estrela do basquete Chinatsu. Até que um dia, uma reviravolta do destino aproxima os dois.",
         "vote_average": 7.9,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 2,
         "mal_id": 61323,
         "nota_mal": 8.29,
@@ -3424,7 +3428,7 @@
         "overview": "Transformado em criança por uma substância misteriosa, o detetive adolescente Conan ajuda na solução de crimes complexos enquanto persegue os vilões que o envenenaram.",
         "vote_average": 8.0,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "mal_id": 235,
         "nota_mal": 8.18,
         "poster_temporada": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg"
@@ -3443,9 +3447,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "tenrai",
-        "fetched_at": "2026-12-16T04:01:57Z",
+        "fetched_at": "2026-12-16T19:15:03Z",
         "temporada": 1,
         "mal_id": 63367,
         "nota_mal": 8.09,
@@ -3468,7 +3472,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 1,
         "mal_id": 61987,
         "proximo_ep": 12,
@@ -3488,9 +3492,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 2,
         "mal_id": 61967,
         "proximo_ep": 12,
@@ -3512,7 +3516,7 @@
         "overview": "Elma Edvaughn nasceu em uma família prestigiosa de mestres espadachins, mas seu futuro se despedaça quando ele desperta a chamada classe \"falha\" de Cavaleiro Pesado. Deserdado e banido, ele recupera as memórias de outra vida. Munido de um conhecimento que ninguém mais possui, ele parte para reescrever seu destino e provar a força da classe \"mais fraca\".",
         "vote_average": 7.767,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 1,
         "mal_id": 59741,
         "proximo_ep": 25,
@@ -3534,7 +3538,7 @@
         "overview": "Transformado em criança por uma substância misteriosa, o detetive adolescente Conan ajuda na solução de crimes complexos enquanto persegue os vilões que o envenenaram.",
         "vote_average": 8.0,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "mal_id": 235,
         "proximo_ep": 1224,
         "proximo_em": 1797670800,
@@ -3555,7 +3559,7 @@
         "overview": "Estamos na era Meiji. Abençoada com uma herança familiar e beleza, Satoko tem como único desejo se casar pelo bem da família. Mas, de repente, um misterioso assassino vem atrás dela?! Para conseguir sair viva daquela situação, Satoko faz uma \"proposta\" ao assassino…",
         "vote_average": 8.829,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "mal_id": 63293,
         "proximo_ep": 11,
         "proximo_em": 1797604200,
@@ -3576,7 +3580,7 @@
         "overview": "Ume Mizunoe, estudante do primeiro ano do ensino médio no Colégio Particular de Fujinari, é excelente em japonês, mas suas notas abaixo da média em disciplinas de exatas podem afetar seu futuro na educação. Ume entra para o conselho estudantil em uma tentativa de melhorar seu saldo acadêmico, mas lá descobre que as integrantes são pra lá de estranhas.",
         "vote_average": 8.7,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 1,
         "mal_id": 61578,
         "proximo_ep": 11,
@@ -3598,7 +3602,7 @@
         "overview": "Rein, o Encantador, é um mago de suporte capaz de aprimorar armas e armaduras. Mas quando é demitido de sua guilda pelo simples motivo de já ter encantado tudo o que eles possuíam, ele decide retomar o poder para si mesmo... literalmente! Rein reverte todos os encantamentos que já aplicou nos equipamentos de seus companheiros de guilda, recuperando os pontos de bônus para si mesmo. Mas será que ele realmente não tem nada melhor para encantar com eles do que algumas roupas simples e uma espada de cobre?",
         "vote_average": 8.636,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 1,
         "mal_id": 63431,
         "proximo_ep": 12,
@@ -3607,28 +3611,6 @@
       },
       {
         "rank": 8,
-        "platform": "_animes_lancamentos",
-        "content_type": "series",
-        "title": "Reincarnated as a Sword",
-        "original_title": "転生したら剣でした",
-        "year": 2022,
-        "tmdb_id": 134667,
-        "imdb_id": "tt15483602",
-        "poster_path": "/Avn1pnxeDznpJStZFq4jOxPM4Ek.jpg",
-        "backdrop_path": "/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
-        "logo_path": "/n7zVxzyhaB2vLdyF5XwwynrgcXO.png",
-        "overview": "A história acompanha Fran, uma jovem meio-fera que vivia como escrava. Após ser salva por uma espada mágica, Fran descobre que o objeto na verdade era um homem na vida passada. Por mais que a espada se lembre da sua antiga existência, ela não consegue lembrar de seu nome e nem de quem era. A partir de então, os dois parte em uma jornada juntos, onde Fran busca se tornar mais forte e a espada descobrir quem era.",
-        "vote_average": 7.3,
-        "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
-        "temporada": 2,
-        "mal_id": 53913,
-        "proximo_ep": 12,
-        "proximo_em": 1797435000,
-        "poster_temporada": "/hzcmCi1hmLva2qgufNgYveblqcl.jpg"
-      },
-      {
-        "rank": 9,
         "platform": "_animes_lancamentos",
         "content_type": "series",
         "title": "Blue Box",
@@ -3642,7 +3624,7 @@
         "overview": "Taiki joga badminton, mas sempre admirou de longe a estrela do basquete Chinatsu. Até que um dia, uma reviravolta do destino aproxima os dois.",
         "vote_average": 7.9,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 2,
         "mal_id": 61323,
         "proximo_ep": 11,
@@ -3650,7 +3632,7 @@
         "poster_temporada": "/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "platform": "_animes_lancamentos",
         "content_type": "series",
         "title": "Parede de Gelo",
@@ -3664,12 +3646,34 @@
         "overview": "Koyuki não consegue se conectar com as pessoas e curte ficar sozinha na escola. Até que Minato aparece e faz de tudo para quebrar o gelo.",
         "vote_average": 8.7,
         "source": "anilist",
-        "fetched_at": "2026-12-16T04:01:58Z",
+        "fetched_at": "2026-12-16T19:15:04Z",
         "temporada": 2,
         "mal_id": 64534,
         "proximo_ep": 12,
         "proximo_em": 1797519360,
         "poster_temporada": "/d03KBIFklbUjz3aHP77dqo9iagN.jpg"
+      },
+      {
+        "rank": 10,
+        "platform": "_animes_lancamentos",
+        "content_type": "series",
+        "title": "Tokyo Revengers",
+        "original_title": "東京リベンジャーズ",
+        "year": 2021,
+        "tmdb_id": 105009,
+        "imdb_id": "tt13196080",
+        "poster_path": "/XbjlgUJknGCv7cNuinxdaFUFNt.jpg",
+        "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+        "logo_path": "/eEGzmdEdVEkduO8IYsltQZo5ejO.png",
+        "overview": "Num momento difícil da sua vida, Takemichi fica ainda pior ao saber que a menina que ele amava desde a época da escola foi morta pela gangue Tokyo Manji. No dia seguinte, ao esperar o trem na estação, Takemichi é empurrado nos trilhos. Mas, em vez de morrer, ele percebe que viajou no tempo, voltando para seus anos de escola. É a chance para Takemichi reescrever sua história e tentar evitar a morte da amada.",
+        "vote_average": 8.403,
+        "source": "anilist",
+        "fetched_at": "2026-12-16T19:15:04Z",
+        "temporada": 1,
+        "mal_id": 59088,
+        "proximo_ep": 12,
+        "proximo_em": 1797610980,
+        "poster_temporada": "/kvsFvhZ9DPKm0KV7TY9nOeXYsWC.jpg"
       }
     ],
     "_animes": [
@@ -3687,9 +3691,9 @@
         "logo_path": "/f6iqLFmexkPkZr2GLG3pXZ7xEZo.png",
         "titled_backdrop_path": "/e4N2vUEmnoLyMQ7pKdvRdDYe75T.jpg",
         "overview": "Anos após a feroz batalha contra Majin Boo, a Terra recupera uma breve paz. Simultaneamente, Bills, o Deus da Destruição, desperta de seu longo sono. Cientes de seu poder avassalador para destruir planetas, Sr. Kaioh e Kaiohshin observam seu retorno com grande temor.",
-        "vote_average": 9.609,
+        "vote_average": 9.61,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/w5ai45092PIlV1Vbt7kswry2C03.jpg"
       },
       {
@@ -3707,7 +3711,7 @@
         "overview": "Maomao levava uma vida tranquila ao lado de seu pai, um boticário renomado. No entanto, sua vida muda da noite pro dia quando ela é vendida como uma simples serva no palácio do imperador. Incapaz de se adaptar à vida na realeza, Maomao decide tomar medidas drásticas quando os herdeiros imperiais adoecem, embarcando numa missão para encontrar a cura. Sua audácia chama a atenção de Jinshi, um belo funcionário do palácio que decide apoiá-la. Agora, Maomao se envolve em intrigas médicas enquanto sua fama se espalha pelos corredores do palácio!",
         "vote_average": 8.676,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/t8fC3K3XnwE6Iso6b1bi5Fdo93n.jpg"
       },
       {
@@ -3723,9 +3727,9 @@
         "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
         "logo_path": "/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
         "overview": "Num mundo onde magia é tudo, Asta e Yuno são abandonados em uma igreja no mesmo dia. Enquanto Yuno possui poderes mágicos excepcionais, Asta é a única pessoa do mundo todo desprovida desse dom. Aos quinze anos, ambos recebem grimórios - livros mágicos que amplificam os poderes do detentor. Asta recebe um raro grimório de anti-magia, capaz de negar e repelir os feitiços do oponente. Dois opostos que nutrem uma rivalidade amigável, Yuno e Asta estão prontos para encarar os mais difíceis desafios para conquistar seu sonho em comum: tornar-se o Rei dos Feiticeiros. Desistir não é opção!",
-        "vote_average": 8.5,
+        "vote_average": 8.536,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg"
       },
       {
@@ -3743,7 +3747,7 @@
         "overview": "Titãs estão quase exterminando a raça humana. Porém alguns estão dispostos a formar um exército de ataque aos seres assassinos. O jovem Eren, após ver sua mãe ser devorada por um titã, decide que não deixará nenhum deles vivo e buscará sua vingança completa.",
         "vote_average": 8.7,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/8aMqmB5xSblsZc7bLMEhE28yHa2.jpg"
       },
       {
@@ -3759,9 +3763,9 @@
         "backdrop_path": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
         "logo_path": "/9F7daAmibx8ZHTE17CdM5FAwiHE.png",
         "overview": "Houve um homem que conquistou tudo aquilo que o mundo tinha a oferecer, o lendário Rei dos Piratas, Gold Roger. Capturado e condenado à execução pelo Governo Mundial, suas últimas palavras lançaram legiões aos mares. \"Meu tesouro? Se quiserem, podem pegá-lo. Procurem-no! Ele contém tudo que este mundo pode oferecer!\". Foi a revelação do maior tesouro, o One Piece, cobiçado por homens de todo o mundo, sonhando com fama e riqueza imensuráveis... Assim começou a Grande Era dos Piratas!",
-        "vote_average": 8.8,
+        "vote_average": 8.754,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg"
       },
       {
@@ -3777,9 +3781,9 @@
         "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
         "logo_path": "/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
         "overview": "Youngwoo Shin é um fracassado na vida real, fazendo bicos para mal conseguir pagar suas dívidas. Até sua família o considera um viciado em videogame sem esperança. Mas quando ele entra no popularíssimo jogo de realidade virtual Satisfy, Youngwoo se transforma em Grid, o Guerreiro… que também é terrivelmente medíocre. Tudo muda quando ele encontra um tomo contendo o conhecimento perdido de um ferreiro lendário. O problema é que usá-lo reinicia todos os seus níveis! Para sobreviver depois de ser forçado a recomeçar do zero, Grid precisará aprimorar suas habilidades e reunir aliados confiáveis… ou não! Quem precisa disso quando se tem equipamentos divinos?!",
-        "vote_average": 7.581,
+        "vote_average": 7.588,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg"
       },
       {
@@ -3795,9 +3799,9 @@
         "backdrop_path": "/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
         "logo_path": "/s4c20xXgSDjbYAcpKchuWRU3zuR.png",
         "overview": "O super-herói mais forte do mundo pode matar qualquer um com um só golpe. Mas, com uma vida sem desafios, ele sofre com o tédio e a depressão.",
-        "vote_average": 8.357,
+        "vote_average": 8.355,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg"
       },
       {
@@ -3816,7 +3820,7 @@
         "overview": "Sofrimento, arrependimento, vergonha: os sentimentos negativos dos humanos tornam-se Maldições, causando terríveis acidentes que podem levar até mesmo à morte. E pra piorar, Maldições só podem ser exorcizadas por outras Maldições. Certo dia, para salvar amigos que estavam sendo atacados por Maldições, Yuji Itadori engole o dedo do Ryomen-Sukuna, absorvendo sua Maldição. Ele então decide se matricular no Colégio Técnico de Feitiçaria de Tóquio, uma organização que combate as Maldições... e assim começa a heróica lenda do garoto que tornou-se uma Maldição para exorcizar uma Maldição.",
         "vote_average": 8.6,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/8R1mMSC1gX1cg5ed7ns49JOEqw3.jpg"
       },
       {
@@ -3834,7 +3838,7 @@
         "overview": "Monstros amedrontadores, criaturas exóticas, riquezas vastas, tesouros misteriosos, terras vis e terras inexploradas... Gon parte em uma aventura para se tornar um caçador profissional que arrisca a própria vida em busca do desconhecido. Pelo caminho, ele conhece outros participantes da Prova dos Caçadores: Kurapika, Leorio e Killua. Será Gon capaz de vencer os grandes desafios da Prova de Caçadores e se tornar o melhor do mundo? Esta jornada selvagem e épica está prestes a começar!!",
         "vote_average": 8.665,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/i2EEr2uBvRlAwJ8d8zTG2Y19mIa.jpg"
       },
       {
@@ -3852,7 +3856,7 @@
         "overview": "O descaso com as leis da alquimia tomou dois dos membros de Edward Elric e deixou a alma de Alphonse presa a uma armadura. Para recuperar o que perderam, os irmãos procuram a Pedra Filosofal. O exército corrupto, os homúnculos, alquimistas estrangeiros... Inimigos e aliados alterarão o curso dos irmãos Elric, mas nada conseguirá mudar seu propósito ou romper o elo entre os dois.",
         "vote_average": 8.719,
         "source": "justwatch",
-        "fetched_at": "2026-12-16T04:01:56Z",
+        "fetched_at": "2026-12-16T19:15:02Z",
         "poster_temporada": "/5ZFUEOULaVml7pQuXxhpR2SmVUw.jpg"
       }
     ]
